@@ -50,7 +50,7 @@ Models
 
 [Download apps](https://claude.com/download)
 
-[Login (opens in new tab)](https://claude.ai/redirect/claudedotcom.v1.c5fb5f23-c796-4e04-9bfb-8f3796d04dc3/login)
+[Login (opens in new tab)](https://claude.ai/redirect/claudedotcom.v1.e9de57ec-17ae-43d4-bd36-35c5b7de7ecd/login)
 
 Developers
 
@@ -140,9 +140,9 @@ Pricing
 *   [Overview](https://claude.com/pricing)
 *   [API](https://claude.com/pricing#api)
 
-[Login](https://claude.ai/redirect/claudedotcom.v1.c5fb5f23-c796-4e04-9bfb-8f3796d04dc3/login)
+[Login](https://claude.ai/redirect/claudedotcom.v1.e9de57ec-17ae-43d4-bd36-35c5b7de7ecd/login)
 
-[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claudedotcom.v1.c5fb5f23-c796-4e04-9bfb-8f3796d04dc3)
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claudedotcom.v1.e9de57ec-17ae-43d4-bd36-35c5b7de7ecd)
 
 Claude Resources
 
@@ -212,7 +212,7 @@ View more
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claudedotcom.v1.c5fb5f23-c796-4e04-9bfb-8f3796d04dc3/login)
+*   [Log in](https://claude.ai/redirect/claudedotcom.v1.e9de57ec-17ae-43d4-bd36-35c5b7de7ecd/login)
 
 ## Capabilities
 
@@ -341,7 +341,7 @@ View more
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claudedotcom.v1.c5fb5f23-c796-4e04-9bfb-8f3796d04dc3/login)
+*   [Log in](https://claude.ai/redirect/claudedotcom.v1.e9de57ec-17ae-43d4-bd36-35c5b7de7ecd/login)
 
 ## Capabilities
 
