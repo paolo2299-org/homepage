@@ -1,5 +1,62 @@
 [
   {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI",
+    "date": "2026-12-01",
+    "tags": [
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "source": "Claude",
+    "date": "2026-11-30",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "source": "Claude",
+    "date": "2026-11-30",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI",
+    "date": "2026-11-30",
+    "tags": [
+      "Case Study",
+      "Agents"
+    ]
+  },
+  {
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI",
+    "date": "2026-11-30",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI",
+    "date": "2026-11-30",
+    "tags": [
+      "Case Study"
+    ]
+  },
+  {
     "title": "Turn artifacts into Mac and Windows apps",
     "url": "https://claude.com/resources/articles/install-as-app",
     "source": "Claude",
