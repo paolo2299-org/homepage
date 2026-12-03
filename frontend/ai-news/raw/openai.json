@@ -1,5 +1,29 @@
 [
   {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "OpenAI",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI",
+    "date": "2026-12-02"
+  },
+  {
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "url": "https://openai.com/index/openai-aws-reinvent-2026",
     "source": "OpenAI",
@@ -36,12 +60,6 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "source": "OpenAI",
@@ -50,6 +68,12 @@
   {
     "title": "How iFood scales coding agents across 15,000 repositories",
     "url": "https://openai.com/business/customer-stories/ifood",
+    "source": "OpenAI",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -102,14 +126,14 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
   {
-    "title": "See PR scans in action",
-    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -120,8 +144,8 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "title": "See PR scans in action",
+    "url": "https://openai.com/business/learn/pr-scans-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -496,53 +520,5 @@
     "url": "https://openai.com/index/heimstaden",
     "source": "OpenAI",
     "date": "2026-11-03"
-  },
-  {
-    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-    "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "source": "OpenAI",
-    "date": "2026-11-03"
-  },
-  {
-    "title": "Scaling Git at OpenAI",
-    "url": "https://openai.com/index/scaling-git-at-openai",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "Introducing the Grid Protectors Program",
-    "url": "https://openai.com/index/grid-protectors-program",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "Rewarding defenders with bigger bug bounties",
-    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "LifeVal",
-    "url": "https://openai.com/index/lifeval",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "url": "https://openai.com/index/dan-driscoll-joins-openai",
-    "source": "OpenAI",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "Qodo builds context into AI code review with Codex",
-    "url": "https://openai.com/index/qodo-codex-plugin",
-    "source": "OpenAI",
-    "date": "2026-11-02"
   }
 ]
