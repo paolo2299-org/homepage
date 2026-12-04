@@ -1,5 +1,44 @@
 [
   {
+    "title": "Understanding the business value of Claude Code",
+    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+    "source": "Claude",
+    "date": "2026-12-03",
+    "tags": [
+      "Enterprise",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI",
+    "date": "2026-12-03",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI",
+    "date": "2026-12-03",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI",
+    "date": "2026-12-03",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
     "title": "New ways to build with Claude on AWS",
     "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
     "source": "Claude",
@@ -61,6 +100,54 @@
     "title": "Bringing dots to more people in ChatGPT",
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "source": "OpenAI",
+    "date": "2026-12-02",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-02",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "source": "OpenAI",
+    "date": "2026-12-02",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "source": "OpenAI",
+    "date": "2026-12-02",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "See what 14 builders are making with Gemini 4 models",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "source": "Google",
+    "date": "2026-12-02",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "source": "Google",
     "date": "2026-12-02",
     "tags": [
       "Product Launch"
@@ -1192,45 +1279,6 @@
     "tags": [
       "Product Launch",
       "Agents"
-    ]
-  },
-  {
-    "title": "Accelerating engineering for the physical world",
-    "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-    "source": "OpenAI",
-    "date": "2026-11-03",
-    "tags": [
-      "Enterprise",
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "How Cisco defends at machine speed with OpenAI",
-    "url": "https://openai.com/index/cisco-cyber",
-    "source": "OpenAI",
-    "date": "2026-11-03",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "url": "https://openai.com/index/heimstaden",
-    "source": "OpenAI",
-    "date": "2026-11-03",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-    "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "source": "OpenAI",
-    "date": "2026-11-03",
-    "tags": [
-      "Opinion"
     ]
   }
 ]
