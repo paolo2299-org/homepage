@@ -1,5 +1,17 @@
 [
   {
+    "title": "Expanding AI access for California\u2019s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI",
+    "date": "2026-12-04"
+  },
+  {
     "title": "How we measure alignment",
     "url": "https://openai.com/index/how-we-measure-alignment",
     "source": "OpenAI",
@@ -96,6 +108,12 @@
     "date": "2026-11-24"
   },
   {
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "source": "OpenAI",
+    "date": "2026-11-24"
+  },
+  {
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "source": "OpenAI",
@@ -104,12 +122,6 @@
   {
     "title": "How iFood scales coding agents across 15,000 repositories",
     "url": "https://openai.com/business/customer-stories/ifood",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -162,18 +174,6 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
     "title": "Explore the Codex Security Plugin",
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "source": "OpenAI",
@@ -182,6 +182,18 @@
   {
     "title": "See PR scans in action",
     "url": "https://openai.com/business/learn/pr-scans-demo",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -216,14 +228,14 @@
     "date": "2026-11-18"
   },
   {
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "title": "Advancing chip design with OpenAI models",
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
@@ -246,14 +258,14 @@
     "date": "2026-11-17"
   },
   {
-    "title": "Astra for Law leads in legal intelligence",
-    "url": "https://openai.com/index/astra-law-6-2",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
   {
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
@@ -294,14 +306,14 @@
     "date": "2026-11-16"
   },
   {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
   {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
@@ -478,53 +490,5 @@
     "url": "https://openai.com/index/cultfit-builds-with-codex",
     "source": "OpenAI",
     "date": "2026-11-05"
-  },
-  {
-    "title": "GPT\u20116 Cyber: Advancing the frontier of aligned cybersecurity agents",
-    "url": "https://openai.com/index/introducing-gpt-6-cyber",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "Merge builds product and business tools with OpenAI technology",
-    "url": "https://openai.com/index/merge-builds-with-openai",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "Flipsnack grows product signups with conversion optimization",
-    "url": "https://openai.com/ads/customers/flipsnack",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "Franklin Templeton uses OpenAI to support investment research",
-    "url": "https://openai.com/index/franklin-templeton",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-    "url": "https://openai.com/index/openai-to-acquire-pierre",
-    "source": "OpenAI",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-    "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-    "source": "OpenAI",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "A thousand fewer paths to root",
-    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-    "source": "OpenAI",
-    "date": "2026-11-04"
   }
 ]
