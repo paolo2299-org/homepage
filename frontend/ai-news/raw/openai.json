@@ -1,5 +1,11 @@
 [
   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-05"
+  },
+  {
     "title": "Expanding AI access for California\u2019s public servants",
     "url": "https://openai.com/index/expanding-ai-access-california-government",
     "source": "OpenAI",
@@ -108,8 +114,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -120,8 +126,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -180,14 +186,14 @@
     "date": "2026-11-19"
   },
   {
-    "title": "See PR scans in action",
-    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
   {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "title": "See PR scans in action",
+    "url": "https://openai.com/business/learn/pr-scans-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -258,14 +264,14 @@
     "date": "2026-11-17"
   },
   {
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
   {
-    "title": "Astra for Law leads in legal intelligence",
-    "url": "https://openai.com/index/astra-law-6-2",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
@@ -306,14 +312,14 @@
     "date": "2026-11-16"
   },
   {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
   {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
@@ -466,29 +472,5 @@
     "url": "https://openai.com/ads/customers/vistaprint",
     "source": "OpenAI",
     "date": "2026-11-09"
-  },
-  {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI\u2019s systems",
-    "url": "https://openai.com/index/partnering-with-hacktron",
-    "source": "OpenAI",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "source": "OpenAI",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "Australian universities are creating AI-native graduates",
-    "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-    "source": "OpenAI",
-    "date": "2026-11-05"
-  },
-  {
-    "title": "Cult.fit builds operational muscle with Codex",
-    "url": "https://openai.com/index/cultfit-builds-with-codex",
-    "source": "OpenAI",
-    "date": "2026-11-05"
   }
 ]
