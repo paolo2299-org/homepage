@@ -1,5 +1,14 @@
 [
   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-05",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
     "title": "Expanding AI access for California’s public servants",
     "url": "https://openai.com/index/expanding-ai-access-california-government",
     "source": "OpenAI",
@@ -1146,26 +1155,6 @@
     "tags": [
       "Developer Tools",
       "Product Launch"
-    ]
-  },
-  {
-    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-    "url": "https://openai.com/index/partnering-with-hacktron",
-    "source": "OpenAI",
-    "date": "2026-11-06",
-    "tags": [
-      "Case Study",
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Measuring how AI agents handle everyday wet-lab science",
-    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "source": "OpenAI",
-    "date": "2026-11-06",
-    "tags": [
-      "Agents",
-      "Opinion"
     ]
   }
 ]
