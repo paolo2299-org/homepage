@@ -114,8 +114,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -126,8 +126,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -180,14 +180,8 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Explore the Codex Security Plugin",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -198,8 +192,14 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -210,14 +210,14 @@
     "date": "2026-11-18"
   },
   {
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "title": "Research acceleration: The jagged frontier",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
@@ -264,14 +264,14 @@
     "date": "2026-11-17"
   },
   {
-    "title": "Astra for Law leads in legal intelligence",
-    "url": "https://openai.com/index/astra-law-6-2",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
   {
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
     "source": "OpenAI",
     "date": "2026-11-17"
   },
@@ -312,14 +312,14 @@
     "date": "2026-11-16"
   },
   {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
   {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "source": "OpenAI",
     "date": "2026-11-16"
   },
