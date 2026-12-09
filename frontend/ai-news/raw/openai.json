@@ -1,5 +1,23 @@
 [
   {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "source": "OpenAI",
@@ -114,14 +132,14 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -180,12 +198,6 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
     "title": "See PR scans in action",
     "url": "https://openai.com/business/learn/pr-scans-demo",
     "source": "OpenAI",
@@ -200,6 +212,12 @@
   {
     "title": "Explore the Codex Security Plugin",
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -234,14 +252,14 @@
     "date": "2026-11-18"
   },
   {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "title": "Advancing chip design with OpenAI models",
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
@@ -446,30 +464,6 @@
   {
     "title": "ChatGPT Enterprise now available in AWS Marketplace",
     "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "source": "OpenAI",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "url": "https://openai.com/index/control-room",
-    "source": "OpenAI",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "url": "https://openai.com/index/coderabbit-codex-daybreak",
-    "source": "OpenAI",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "url": "https://openai.com/index/kuken",
-    "source": "OpenAI",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "How VistaPrint helps small businesses get the word out",
-    "url": "https://openai.com/ads/customers/vistaprint",
     "source": "OpenAI",
     "date": "2026-11-09"
   }
