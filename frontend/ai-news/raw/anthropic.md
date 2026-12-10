@@ -20,12 +20,19 @@ Products
 *   [Claude Platform](https://claude.com/platform/api)
 *   [Claude Tag](https://claude.com/product/tag)
 
-Specialized
+More from Claude
+
+*   Specialized
+*   Capabilities
+*   Extensions
+*   Models
+
+Product announcement
+
+[Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.](https://claude.com/resources/articles/claude-duet)
 
 *   [Claude Security](https://claude.com/product/claude-security)
 *   [Claude Science](https://claude.com/product/claude-science)
-
-Capabilities
 
 *   [Artifacts](https://claude.com/features/artifacts)
 *   [Design](https://claude.com/product/design)
@@ -33,13 +40,9 @@ Capabilities
 *   [Plugins](https://claude.com/marketplace/plugins)
 *   [Skills](https://claude.com/skills)
 
-Extensions
-
 *   [Claude in Chrome](https://claude.com/claude-in-chrome)
 *   [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 *   [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
-
-Models
 
 *   [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
 *   [Opus](https://www.anthropic.com/claude/opus)
@@ -50,7 +53,7 @@ Models
 
 [Download apps](https://claude.com/download)
 
-[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.cdec7c35-b8b3-4980-b146-2f98dfeea42a/login)
+[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914/login)
 
 Developers
 
@@ -64,12 +67,20 @@ Build with
 
 For developers
 
+*   Docs and reference
+*   Learn and community
+
+Featured story
+
+[Stripe Stripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
 *   [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+*   [Cookbooks](https://platform.claude.com/cookbook/)
+*   [Platform Docs](https://platform.claude.com/docs/en/home)
+
 *   [Claude Academy](https://academy.claude.com/)
 *   [Community](https://claude.com/community)
-*   [Cookbooks](https://platform.claude.com/cookbook/)
 *   [Developer blog](https://claude.dev/)
-*   [Platform Docs](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -77,27 +88,31 @@ For developers
 
 Enterprise
 
-Enterprise
+Products
 
 *   [Overview](https://claude.com/solutions/enterprise)
 *   [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
 *   [Claude Platform](https://claude.com/platform/api)
 *   [Claude Ship](https://claude.com/product/claude-ship)
 
-Use Cases
+Solutions
+
+*   Use Cases
+*   Departments
+*   Industries
+
+Featured story
+
+[Palo Alto Networks Palo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
 
 *   [AI Agents](https://claude.com/solutions/agents)
 *   [Coding](https://claude.com/solutions/coding)
 *   [Commerce](https://claude.com/solutions/commerce)
 
-Departments
-
 *   [Customer support](https://claude.com/solutions/customer-support)
 *   [Cybersecurity](https://claude.com/solutions/cybersecurity)
 *   [Legal](https://claude.com/solutions/legal)
 *   [Sales](https://claude.com/solutions/sales)
-
-Industries
 
 *   [Financial advisors](https://claude.com/solutions/financial-advisors)
 *   [Financial services](https://claude.com/solutions/financial-services)
@@ -111,7 +126,7 @@ Industries
 
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -122,30 +137,41 @@ Insights
 *   [Resources](https://claude.com/resources)
 *   [Articles](https://claude.com/resources/articles)
 *   [Webinars](https://claude.com/resources/webinars)
+*   [Changelog](https://claude.com/changelog)
 *   [Customer stories](https://claude.com/customers)
-*   [Marketplace](https://claude.com/marketplace)
 *   [Anthropic news](https://www.anthropic.com/news)
 
-Learn
+Go further
+
+*   Learn
+*   [Events](https://www.anthropic.com/events)
+*   [Community](https://claude.com/community)
+*   [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 
 *   [Claude Academy](https://academy.claude.com/)
 *   [Courses](https://academy.claude.com/courses)
 *   [Tutorials](https://academy.claude.com/tutorials)
 *   [Use cases](https://academy.claude.com/use-cases)
 
-Connect
-
-*   [Events](https://www.anthropic.com/events)
-*   [Community](https://claude.com/community)
-
 Pricing
 
-*   [Overview](https://claude.com/pricing)
+Plans
+
+*   [Individual](https://claude.com/pricing)
+*   [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
 *   [API](https://claude.com/pricing#api)
 
-[Login](https://claude.ai/redirect/claude_com.v1.cdec7c35-b8b3-4980-b146-2f98dfeea42a/login)
+Help choosing
 
-[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.cdec7c35-b8b3-4980-b146-2f98dfeea42a)
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914/buying-agent)
+
+[Login](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914/login)
+
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914)
 
 Claude Resources
 
@@ -176,6 +202,8 @@ Unsubscribe at any time.
 
 News, announcements, and stories from Anthropic about Claude and the people building with it.
 
+[Article Dec 9, 2026 ### Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps](https://claude.com/resources/articles/explore-artifacts)
+
 [Article Nov 23, 2026 ### Zero data retention with Enterprise Frontier Safeguards is now in beta Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 
 [Article Nov 10, 2026 ### Introducing Claude Whiteboards, Claude Sheets, and Claude Data Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude. Claude apps](https://claude.com/resources/articles/sheets-whiteboards-data)
@@ -184,17 +212,15 @@ News, announcements, and stories from Anthropic about Claude and the people buil
 
 [Article Oct 21, 2026 ### Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers. ![Image 1](https://assets.claude.com/9273e22b909074c1c2d42ca3514a239623f8af40.svg)](https://claude.com/resources/articles/claude-duet)
 
-[Article Dec 8, 2026 ### Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+[Article Dec 9, 2026 ### Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps](https://claude.com/resources/articles/explore-artifacts)
 
-[Article Nov 23, 2026 ### Zero data retention with Enterprise Frontier Safeguards is now in beta Claude Platform](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
-
-Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+Featured resource 1 of 5: Find and build on artifacts your coworkers share
 
 Advanced filters
 
-Showing 11 of 344 resources
+Showing 11 of 348 resources
 
-[Article Dec 8, 2026 ### Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026 ### Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026 ### Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved. Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Dec 8, 2026 ### Our PRs doubled every 45 days. Here's how code review kept up. How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes. Claude Code (opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026 ### Unhobbling agent harnesses Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them. Claude Platform Claude Code (opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026 ### How Anthropic's engineers turn ideas into AI agents The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises. Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Dec 3, 2026 ### Containing AI agents with honeytokens We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes. Claude Enterprise (opens in new tab)](https://www.anthropic.com/research/honeytokens)[Article Dec 3, 2026 ### Understanding the business value of Claude Code We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized. Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)[Article Dec 2, 2026 ### New ways to build with Claude on AWS Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude. Claude Managed Agents](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)[Article Dec 2, 2026 ### Claude Managed Agents for Amazon Bedrock is now available in public preview Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock. Claude Managed Agents](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)[Article Dec 2, 2026 ### Run Claude on premises via AWS AI Factories Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude Platform](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+[Article Dec 9, 2026 ### Keep agents working while they wait for tools Claude Platform Claude Managed Agents](https://claude.com/resources/articles/async-tools)[Article Dec 9, 2026 ### Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps](https://claude.com/resources/articles/explore-artifacts)[Article Dec 9, 2026 ### Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) Claude Enterprise Claude apps](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)[Article Dec 9, 2026 ### The political economy of multi-agent governance Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.” Claude Platform (opens in new tab)](https://www.anthropic.com/research/multi-agent-governance)[Article Dec 8, 2026 ### Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)[Article Dec 8, 2026 ### Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude Tag](https://claude.com/resources/articles/workload-authorization-grant)[Article Dec 8, 2026 ### Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved. Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)[Article Dec 8, 2026 ### Our PRs doubled every 45 days. Here's how code review kept up. How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes. Claude Code (opens in new tab)](https://claude.dev/blog/our-prs-doubled-every-45-days/)[Article Dec 8, 2026 ### Unhobbling agent harnesses Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them. Claude Platform Claude Code (opens in new tab)](https://claude.dev/blog/unhobbling-agent-harnesses/)[Article Dec 7, 2026 ### How Anthropic's engineers turn ideas into AI agents The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises. Claude Platform](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)[Article Dec 3, 2026 ### Containing AI agents with honeytokens We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes. Claude Enterprise (opens in new tab)](https://www.anthropic.com/research/honeytokens)
 
 [View more](https://claude.com/resources/articles?page=2)
 
@@ -215,7 +241,7 @@ Showing 11 of 344 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.cdec7c35-b8b3-4980-b146-2f98dfeea42a/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914/login)
 
 ## Capabilities
 
@@ -292,6 +318,7 @@ Showing 11 of 344 resources
 *   [Overview](https://claude.com/resources)
 *   [Articles](https://claude.com/resources/articles)
 *   [Webinars](https://claude.com/resources/webinars)
+*   [Changelog](https://claude.com/changelog)
 *   [Claude partner network](https://claude.com/partners)
 *   [Claude Academy](https://academy.claude.com/)
 *   [Customer stories](https://claude.com/customers)
@@ -344,7 +371,7 @@ Showing 11 of 344 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.cdec7c35-b8b3-4980-b146-2f98dfeea42a/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.7df0d98d-9a13-471e-9b36-773a03ff8914/login)
 
 ## Capabilities
 
@@ -421,6 +448,7 @@ Showing 11 of 344 resources
 *   [Overview](https://claude.com/resources)
 *   [Articles](https://claude.com/resources/articles)
 *   [Webinars](https://claude.com/resources/webinars)
+*   [Changelog](https://claude.com/changelog)
 *   [Claude partner network](https://claude.com/partners)
 *   [Claude Academy](https://academy.claude.com/)
 *   [Customer stories](https://claude.com/customers)
