@@ -1,5 +1,84 @@
 [
   {
+    "title": "Claude Tag is now generally available in Slack",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "source": "Claude",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch",
+      "Agents"
+    ]
+  },
+  {
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "source": "Claude",
+    "date": "2026-12-08",
+    "tags": [
+      "Agents",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "source": "Claude",
+    "date": "2026-12-08",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+    "source": "Claude",
+    "date": "2026-12-08",
+    "tags": [
+      "Developer Tools",
+      "Case Study"
+    ]
+  },
+  {
+    "title": "Unhobbling agent harnesses",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "source": "Claude",
+    "date": "2026-12-08",
+    "tags": [
+      "Agents",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI",
+    "date": "2026-12-08",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "date": "2026-12-08",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "date": "2026-12-08",
+    "tags": [
+      "Enterprise",
+      "Case Study"
+    ]
+  },
+  {
     "title": "How Anthropic's engineers turn ideas into AI agents",
     "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
     "source": "Claude",
@@ -7,6 +86,15 @@
     "tags": [
       "Agents",
       "Enterprise"
+    ]
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "source": "Google",
+    "date": "2026-12-07",
+    "tags": [
+      "Developer Tools"
     ]
   },
   {
@@ -1069,102 +1157,6 @@
     "tags": [
       "Product Launch",
       "Developer Tools"
-    ]
-  },
-  {
-    "title": "JPMorganChase expands Claude Code to more employees across the firm",
-    "url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
-    "source": "Claude",
-    "date": "2026-11-09",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Claude Fable 5.2 and Mythos 5.2",
-    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "source": "Claude",
-    "date": "2026-11-09",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "Claude can design electronic prototypes from start to finish",
-    "url": "https://www.anthropic.com/research/claude-electronics-design",
-    "source": "Claude",
-    "date": "2026-11-09",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
-    "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
-    "source": "Claude",
-    "date": "2026-11-09",
-    "tags": [
-      "Agents",
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Which Claude model should you build with?",
-    "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
-    "source": "Claude",
-    "date": "2026-11-09",
-    "tags": [
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "ChatGPT Enterprise now available in AWS Marketplace",
-    "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "source": "OpenAI",
-    "date": "2026-11-09",
-    "tags": [
-      "Product Launch",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "url": "https://openai.com/index/control-room",
-    "source": "OpenAI",
-    "date": "2026-11-09",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "url": "https://openai.com/index/coderabbit-codex-daybreak",
-    "source": "OpenAI",
-    "date": "2026-11-09",
-    "tags": [
-      "Case Study",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "url": "https://openai.com/index/kuken",
-    "source": "OpenAI",
-    "date": "2026-11-09",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Developers can now build with Google Maps Platform in AI Studio.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio/",
-    "source": "Google",
-    "date": "2026-11-09",
-    "tags": [
-      "Developer Tools",
-      "Product Launch"
     ]
   }
 ]
