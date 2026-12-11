@@ -1,5 +1,92 @@
 [
   {
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "OpenAI",
+    "date": "2026-12-10",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI",
+    "date": "2026-12-10",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Keep agents working while they wait for tools",
+    "url": "https://claude.com/resources/articles/async-tools",
+    "source": "Claude",
+    "date": "2026-12-09",
+    "tags": [
+      "Agents",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Find and build on artifacts your coworkers share",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source": "Claude",
+    "date": "2026-12-09",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "source": "Claude",
+    "date": "2026-12-09",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "The political economy of multi-agent governance",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "source": "Claude",
+    "date": "2026-12-09",
+    "tags": [
+      "Agents",
+      "Opinion"
+    ]
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI",
+    "date": "2026-12-09",
+    "tags": [
+      "Opinion",
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI",
+    "date": "2026-12-09",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI",
+    "date": "2026-12-09",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
     "title": "Claude Tag is now generally available in Slack",
     "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
     "source": "Claude",
@@ -1050,110 +1137,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
     "source": "Google",
     "date": "2026-11-11",
-    "tags": [
-      "Product Launch",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "Closing the AI guidance gap in education",
-    "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-    "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-    "source": "Claude",
-    "date": "2026-11-10",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "How Curative is building a national provider network with agents on Claude",
-    "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-    "source": "Claude",
-    "date": "2026-11-10",
-    "tags": [
-      "Case Study",
-      "Agents"
-    ]
-  },
-  {
-    "title": "Your apps can now open in Claude, and Claude can work in them",
-    "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-    "source": "Claude",
-    "date": "2026-11-10",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-    "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-    "source": "Claude",
-    "date": "2026-11-10",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "Helping caregivers use AI in everyday life",
-    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Introducing Businesses in ChatGPT",
-    "url": "https://openai.com/index/introducing-businesses-chatgpt",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Product Launch",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-    "url": "https://openai.com/index/singapore-airlines-travel-work",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "url": "https://openai.com/index/ai-effect-on-freelance-work",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "url": "https://openai.com/index/cogent-security",
-    "source": "OpenAI",
-    "date": "2026-11-10",
-    "tags": [
-      "Enterprise",
-      "Case Study"
-    ]
-  },
-  {
-    "title": "Gemini 4 Carbon is now available for developers.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers/",
-    "source": "Google",
-    "date": "2026-11-10",
     "tags": [
       "Product Launch",
       "Developer Tools"
