@@ -1,5 +1,24 @@
 [
   {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "date": "2026-12-11",
+    "tags": [
+      "Case Study"
+    ]
+  },
+  {
+    "title": "Giving defenders the advantage in the AI transition",
+    "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+    "source": "Claude",
+    "date": "2026-12-11",
+    "tags": [
+      "Opinion",
+      "Enterprise"
+    ]
+  },
+  {
     "title": "Investing in San Francisco",
     "url": "https://openai.com/index/investing-in-san-francisco-housing",
     "source": "OpenAI",
@@ -15,6 +34,33 @@
     "date": "2026-12-10",
     "tags": [
       "Opinion"
+    ]
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI",
+    "date": "2026-12-10",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI",
+    "date": "2026-12-10",
+    "tags": [
+      "Case Study"
+    ]
+  },
+  {
+    "title": "Work has a new rhythm with Claude Duet",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "source": "Claude",
+    "date": "2026-12-10",
+    "tags": [
+      "Product Launch"
     ]
   },
   {
@@ -84,6 +130,16 @@
     "date": "2026-12-09",
     "tags": [
       "Opinion"
+    ]
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "source": "Google",
+    "date": "2026-12-09",
+    "tags": [
+      "Developer Tools",
+      "Agents"
     ]
   },
   {
@@ -1108,35 +1164,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
     "source": "Google",
     "date": "2026-11-12",
-    "tags": [
-      "Product Launch",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "source": "OpenAI",
-    "date": "2026-11-11",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-    "url": "https://openai.com/index/jiostar-vijay-seshadri",
-    "source": "OpenAI",
-    "date": "2026-11-11",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "source": "Google",
-    "date": "2026-11-11",
     "tags": [
       "Product Launch",
       "Developer Tools"
