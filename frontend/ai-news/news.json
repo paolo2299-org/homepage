@@ -19,6 +19,15 @@
     ]
   },
   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "date": "2026-12-11",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
     "title": "Investing in San Francisco",
     "url": "https://openai.com/index/investing-in-san-francisco-housing",
     "source": "OpenAI",
@@ -61,6 +70,16 @@
     "date": "2026-12-10",
     "tags": [
       "Product Launch"
+    ]
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "source": "Google",
+    "date": "2026-12-10",
+    "tags": [
+      "Product Launch",
+      "Developer Tools"
     ]
   },
   {
@@ -1050,122 +1069,6 @@
     "source": "Google",
     "date": "2026-11-13",
     "tags": [
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "source": "OpenAI",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "url": "https://openai.com/business/customer-stories/amplitude",
-    "source": "OpenAI",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Gondola doubles revenue as its team builds more with Codex",
-    "url": "https://openai.com/business/customer-stories/gondola",
-    "source": "OpenAI",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "source": "OpenAI",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "Supporting research on AI and children’s safety",
-    "url": "https://openai.com/index/children-first-declaration",
-    "source": "OpenAI",
-    "date": "2026-11-12",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Operate Claude Managed Agents inside your security perimeter",
-    "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Product Launch",
-      "Agents"
-    ]
-  },
-  {
-    "title": "J. Crew brings its signature approach to styling to life with Claude",
-    "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study"
-    ]
-  },
-  {
-    "title": "Introducing Claude for Manufacturing",
-    "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Product Launch",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Introducing Claude Meetings",
-    "url": "https://claude.com/resources/articles/claude-meetings",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-    "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "The Claude Tag guide for startups",
-    "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-    "source": "Claude",
-    "date": "2026-11-12",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
-    "source": "Google",
-    "date": "2026-11-12",
-    "tags": [
-      "Product Launch",
       "Developer Tools"
     ]
   }
