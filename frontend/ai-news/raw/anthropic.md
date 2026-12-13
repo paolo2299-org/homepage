@@ -20,19 +20,12 @@ Products
 *   [Claude Platform](https://claude.com/platform/api)
 *   [Claude Tag](https://claude.com/product/tag)
 
-More from Claude
-
-*   Specialized
-*   Capabilities
-*   Extensions
-*   Models
-
-Product announcement
-
-[Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+Specialized
 
 *   [Claude Security](https://claude.com/product/claude-security)
 *   [Claude Science](https://claude.com/product/claude-science)
+
+Capabilities
 
 *   [Artifacts](https://claude.com/features/artifacts)
 *   [Design](https://claude.com/product/design)
@@ -40,9 +33,13 @@ Product announcement
 *   [Plugins](https://claude.com/marketplace/plugins)
 *   [Skills](https://claude.com/skills)
 
+Extensions
+
 *   [Claude in Chrome](https://claude.com/claude-in-chrome)
 *   [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 *   [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+Models
 
 *   [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
 *   [Opus](https://www.anthropic.com/claude/opus)
@@ -53,7 +50,7 @@ Product announcement
 
 [Download apps](https://claude.com/download)
 
-[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d/login)
+[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.9cd915eb-82b8-4304-a1bf-ac44b2fa8066/login)
 
 Developers
 
@@ -67,20 +64,12 @@ Build with
 
 For developers
 
-*   Docs and reference
-*   Learn and community
-
-Featured story
-
-[Stripe Stripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
-
 *   [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
-*   [Cookbooks](https://platform.claude.com/cookbook/)
-*   [Platform Docs](https://platform.claude.com/docs/en/home)
-
 *   [Claude Academy](https://academy.claude.com/)
 *   [Community](https://claude.com/community)
+*   [Cookbooks](https://platform.claude.com/cookbook/)
 *   [Developer blog](https://claude.dev/)
+*   [Platform Docs](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -88,31 +77,27 @@ Featured story
 
 Enterprise
 
-Products
+Enterprise
 
 *   [Overview](https://claude.com/solutions/enterprise)
 *   [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
 *   [Claude Platform](https://claude.com/platform/api)
 *   [Claude Ship](https://claude.com/product/claude-ship)
 
-Solutions
-
-*   Use Cases
-*   Departments
-*   Industries
-
-Featured story
-
-[Palo Alto Networks Palo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
+Use Cases
 
 *   [AI Agents](https://claude.com/solutions/agents)
 *   [Coding](https://claude.com/solutions/coding)
 *   [Commerce](https://claude.com/solutions/commerce)
 
+Departments
+
 *   [Customer support](https://claude.com/solutions/customer-support)
 *   [Cybersecurity](https://claude.com/solutions/cybersecurity)
 *   [Legal](https://claude.com/solutions/legal)
 *   [Sales](https://claude.com/solutions/sales)
+
+Industries
 
 *   [Financial advisors](https://claude.com/solutions/financial-advisors)
 *   [Financial services](https://claude.com/solutions/financial-services)
@@ -126,7 +111,7 @@ Featured story
 
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -139,39 +124,29 @@ Insights
 *   [Webinars](https://claude.com/resources/webinars)
 *   [Changelog](https://claude.com/changelog)
 *   [Customer stories](https://claude.com/customers)
+*   [Marketplace](https://claude.com/marketplace)
 *   [Anthropic news](https://www.anthropic.com/news)
 
-Go further
-
-*   Learn
-*   [Events](https://www.anthropic.com/events)
-*   [Community](https://claude.com/community)
-*   [Marketplace](https://claude.com/marketplace)
-
-Featured article
-
-[The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+Learn
 
 *   [Claude Academy](https://academy.claude.com/)
 *   [Courses](https://academy.claude.com/courses)
 *   [Tutorials](https://academy.claude.com/tutorials)
 *   [Use cases](https://academy.claude.com/use-cases)
 
+Connect
+
+*   [Events](https://www.anthropic.com/events)
+*   [Community](https://claude.com/community)
+
 Pricing
 
-Plans
-
-*   [Individual](https://claude.com/pricing)
-*   [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
+*   [Overview](https://claude.com/pricing)
 *   [API](https://claude.com/pricing#api)
 
-Help choosing
+[Login](https://claude.ai/redirect/claude_com.v1.9cd915eb-82b8-4304-a1bf-ac44b2fa8066/login)
 
-[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d/buying-agent)
-
-[Login](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d/login)
-
-[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d)
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.9cd915eb-82b8-4304-a1bf-ac44b2fa8066)
 
 Claude Resources
 
@@ -241,7 +216,7 @@ Showing 11 of 350 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.9cd915eb-82b8-4304-a1bf-ac44b2fa8066/login)
 
 ## Capabilities
 
@@ -300,7 +275,6 @@ Showing 11 of 350 resources
 
 *   [Developer docs](https://code.claude.com/docs/en/overview)
 *   [Developer blog](https://claude.dev/)
-*   [Changelog](https://claude.com/changelog)
 *   [Community](https://claude.com/community)
 *   [Console](https://platform.claude.com/docs/en/home)
 *   [Engineering at Anthropic](https://www.anthropic.com/engineering)
@@ -372,7 +346,7 @@ Showing 11 of 350 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.689b2d39-4c81-4588-9e3d-1f2323b7113d/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.9cd915eb-82b8-4304-a1bf-ac44b2fa8066/login)
 
 ## Capabilities
 
@@ -431,7 +405,6 @@ Showing 11 of 350 resources
 
 *   [Developer docs](https://code.claude.com/docs/en/overview)
 *   [Developer blog](https://claude.dev/)
-*   [Changelog](https://claude.com/changelog)
 *   [Community](https://claude.com/community)
 *   [Console](https://platform.claude.com/docs/en/home)
 *   [Engineering at Anthropic](https://www.anthropic.com/engineering)
