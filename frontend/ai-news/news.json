@@ -1,5 +1,24 @@
 [
   {
+    "title": "Don't let infrastructure slow down your agent build",
+    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "source": "Claude",
+    "date": "2026-12-14",
+    "tags": [
+      "Agents",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Case Study"
+    ]
+  },
+  {
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "source": "OpenAI",
