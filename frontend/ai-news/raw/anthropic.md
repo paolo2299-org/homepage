@@ -52,7 +52,7 @@ Product announcement
 
 [Download apps](https://claude.com/download)
 
-[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006/login)
+[Login (opens in new tab)](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7/login)
 
 Developers
 
@@ -171,11 +171,11 @@ Plans
 
 Help choosing
 
-[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006/buying-agent)
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7/buying-agent)
 
-[Login](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006/login)
+[Login](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7/login)
 
-[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006)
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7)
 
 Claude Resources
 
@@ -245,7 +245,7 @@ Showing 11 of 355 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7/login)
 
 ## Capabilities
 
@@ -375,7 +375,7 @@ Showing 11 of 355 resources
 *   [Code Review](https://claude.com/product/code-review)
 *   [Download app](https://claude.com/download)
 *   [Pricing](https://claude.com/pricing)
-*   [Log in](https://claude.ai/redirect/claude_com.v1.da9ecd28-a1be-4256-aa89-fb26eac8e006/login)
+*   [Log in](https://claude.ai/redirect/claude_com.v1.bbc88f16-db6a-40e6-af27-6099acf424f7/login)
 
 ## Capabilities
 

@@ -1,13 +1,19 @@
 [
   {
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   {
     "title": "Dynamic Weird Machine Programming",
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
@@ -48,8 +54,8 @@
     "date": "2026-12-14"
   },
   {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
     "date": "2026-12-14"
   },
@@ -60,8 +66,8 @@
     "date": "2026-12-14"
   },
   {
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "date": "2026-12-14"
   },
@@ -252,12 +258,6 @@
     "date": "2026-11-24"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
     "title": "How Intentful uses dots to make more time for growth",
     "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
@@ -266,6 +266,12 @@
   {
     "title": "How iFood scales coding agents across 15,000 repositories",
     "url": "https://openai.com/business/customer-stories/ifood",
+    "source": "OpenAI",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -318,20 +324,14 @@
     "date": "2026-11-19"
   },
   {
-    "title": "See PR scans in action",
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "Explore the Codex Security Plugin",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "source": "OpenAI",
-    "date": "2026-11-19"
-  },
-  {
     "title": "Deploying Daybreak Red",
     "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "See PR scans in action",
+    "url": "https://openai.com/business/learn/pr-scans-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -342,20 +342,26 @@
     "date": "2026-11-19"
   },
   {
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "source": "OpenAI",
+    "date": "2026-11-19"
+  },
+  {
     "title": "The silent consensus",
     "url": "https://openai.com/index/the-silent-consensus",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "title": "Research acceleration: The jagged frontier",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
@@ -424,65 +430,5 @@
     "url": "https://openai.com/index/strengthening-online-child-safety",
     "source": "OpenAI",
     "date": "2026-11-16"
-  },
-  {
-    "title": "Science at the Frontier: How scientists use ChatGPT",
-    "url": "https://openai.com/index/science-at-the-frontier",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "How Revolut raises ambition without lowering the bar",
-    "url": "https://openai.com/business/customer-stories/revolut",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
-    "url": "https://openai.com/index/lvmh-media-division-partnership",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "Our first phase of embedded assessments",
-    "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "Advancing computer-use agents for healthcare teams",
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "The King\u2019s Trust and OpenAI launch \u00a31m partnership",
-    "url": "https://openai.com/index/the-kings-trust-and-openai",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "At Holiday Extras, dots get to work before anyone asks",
-    "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "A step toward defining the Standard Model on a lattice",
-    "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-    "source": "OpenAI",
-    "date": "2026-11-15"
-  },
-  {
-    "title": "Our new blog for science",
-    "url": "https://openai.com/index/our-new-blog-for-science",
-    "source": "OpenAI",
-    "date": "2026-11-15"
   }
 ]
