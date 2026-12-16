@@ -1,5 +1,62 @@
 [
   {
+    "title": "Making Claude Science easier to use and share",
+    "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "source": "Claude",
+    "date": "2026-12-15",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "Bringing Salesforce into Claude",
+    "url": "https://claude.com/resources/articles/salesforce-in-claude",
+    "source": "Claude",
+    "date": "2026-12-15",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI",
+    "date": "2026-12-15",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI",
+    "date": "2026-12-15",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI",
+    "date": "2026-12-15",
+    "tags": [
+      "Enterprise",
+      "Opinion"
+    ]
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI",
+    "date": "2026-12-15",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
+    ]
+  },
+  {
     "title": "Don't let infrastructure slow down your agent build",
     "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
     "source": "Claude",
@@ -16,6 +73,91 @@
     "date": "2026-12-14",
     "tags": [
       "Case Study"
+    ]
+  },
+  {
+    "title": "Introducing a model router for Claude Enterprise",
+    "url": "https://claude.com/resources/articles/auto-model-router",
+    "source": "Claude",
+    "date": "2026-12-14",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Introducing the reseller program for the Claude Partner Network",
+    "url": "https://claude.com/resources/articles/introducing-reseller-program",
+    "source": "Claude",
+    "date": "2026-12-14",
+    "tags": [
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Make your own phone widgets with Claude",
+    "url": "https://claude.com/resources/articles/make-widgets",
+    "source": "Claude",
+    "date": "2026-12-14",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Case Study",
+      "Agents"
+    ]
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "OpenAI",
+    "date": "2026-12-14",
+    "tags": [
+      "Case Study",
+      "Developer Tools"
     ]
   },
   {
@@ -1033,24 +1175,6 @@
     "tags": [
       "Case Study",
       "Agents"
-    ]
-  },
-  {
-    "title": "A step toward defining the Standard Model on a lattice",
-    "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-    "source": "OpenAI",
-    "date": "2026-11-15",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Our new blog for science",
-    "url": "https://openai.com/index/our-new-blog-for-science",
-    "source": "OpenAI",
-    "date": "2026-11-15",
-    "tags": [
-      "Product Launch"
     ]
   }
 ]
