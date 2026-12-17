@@ -6,6 +6,12 @@
     "date": "2026-12-16"
   },
   {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Dynamic Weird Machine Programming",
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
@@ -54,6 +60,12 @@
     "date": "2026-12-14"
   },
   {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "date": "2026-12-14"
+  },
+  {
     "title": "How teams across MIXI build software with Codex",
     "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
@@ -62,12 +74,6 @@
   {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "source": "OpenAI",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "date": "2026-12-14"
   },
@@ -258,8 +264,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -270,8 +276,8 @@
     "date": "2026-11-24"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
@@ -324,8 +330,8 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -336,8 +342,8 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -378,14 +384,14 @@
     "date": "2026-11-18"
   },
   {
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
   {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "title": "Advancing chip design with OpenAI models",
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "source": "OpenAI",
     "date": "2026-11-18"
   },
@@ -394,41 +400,5 @@
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "source": "OpenAI",
     "date": "2026-11-17"
-  },
-  {
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "source": "OpenAI",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Introducing ChatGPT for Sales",
-    "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "source": "OpenAI",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Introducing OpenAI for Chile",
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "source": "OpenAI",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Astra for Law leads in legal intelligence",
-    "url": "https://openai.com/index/astra-law-6-2",
-    "source": "OpenAI",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Broadening access to AI for scientists",
-    "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "source": "OpenAI",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-    "url": "https://openai.com/index/strengthening-online-child-safety",
-    "source": "OpenAI",
-    "date": "2026-11-16"
   }
 ]
