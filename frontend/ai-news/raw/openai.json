@@ -1,5 +1,17 @@
 [
   {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "PerfectTed is making AI everyone\u2019s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "date": "2026-12-17"
+  },
+  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI",
@@ -12,14 +24,14 @@
     "date": "2026-12-16"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
   {
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
@@ -60,12 +72,6 @@
     "date": "2026-12-14"
   },
   {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "source": "OpenAI",
-    "date": "2026-12-14"
-  },
-  {
     "title": "How teams across MIXI build software with Codex",
     "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
@@ -74,6 +80,12 @@
   {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "source": "OpenAI",
     "date": "2026-12-14"
   },
@@ -216,14 +228,14 @@
     "date": "2026-12-02"
   },
   {
-    "title": "Momentic builds software tests that adapt as products change",
-    "url": "https://openai.com/business/customer-stories/momentic",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "source": "OpenAI",
     "date": "2026-12-02"
   },
   {
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
     "source": "OpenAI",
     "date": "2026-12-02"
   },
@@ -330,8 +342,8 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -342,14 +354,14 @@
     "date": "2026-11-19"
   },
   {
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
   {
-    "title": "Explore the Codex Security Plugin",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "source": "OpenAI",
     "date": "2026-11-19"
   },
@@ -358,47 +370,5 @@
     "url": "https://openai.com/index/the-silent-consensus",
     "source": "OpenAI",
     "date": "2026-11-18"
-  },
-  {
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Inside the Codex sandbox",
-    "url": "https://openai.com/index/inside-the-codex-sandbox",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Managing frontier AI risk: From training to deployment",
-    "url": "https://openai.com/index/managing-frontier-ai-risk",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "source": "OpenAI",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "source": "OpenAI",
-    "date": "2026-11-17"
   }
 ]
