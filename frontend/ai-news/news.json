@@ -1,5 +1,24 @@
 [
   {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI",
+    "date": "2026-12-17",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "date": "2026-12-17",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI",
@@ -57,6 +76,15 @@
     "tags": [
       "Case Study",
       "Enterprise"
+    ]
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "Google",
+    "date": "2026-12-16",
+    "tags": [
+      "Product Launch"
     ]
   },
   {
@@ -1007,72 +1035,6 @@
     "tags": [
       "Product Launch",
       "Developer Tools"
-    ]
-  },
-  {
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "The Silent Consensus",
-    "url": "https://openai.com/index/the-silent-consensus",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Inside the Codex sandbox",
-    "url": "https://openai.com/index/inside-the-codex-sandbox",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Developer Tools",
-      "Agents"
-    ]
-  },
-  {
-    "title": "Managing frontier AI risk: From training to deployment",
-    "url": "https://openai.com/index/managing-frontier-ai-risk",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "source": "OpenAI",
-    "date": "2026-11-18",
-    "tags": [
-      "Case Study",
-      "Enterprise"
     ]
   }
 ]
