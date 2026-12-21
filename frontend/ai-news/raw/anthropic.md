@@ -4,7 +4,7 @@ URL Source: https://claude.com/blog
 
 Final URL: https://claude.com/resources/articles
 
-Published Time: Sun, 20 Dec 2026 08:09:45 GMT
+Published Time: Mon, 21 Dec 2026 08:12:15 GMT
 
 Markdown Content:
 Showing 11 of 367 resources
