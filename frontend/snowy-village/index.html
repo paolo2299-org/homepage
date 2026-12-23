@@ -15,17 +15,26 @@ button.main{background:var(--glow);color:#2b1702;border-color:var(--glow)}button
 #bar{position:fixed;left:max(16px,env(safe-area-inset-left));right:16px;bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:10px;flex-wrap:wrap;align-items:center;transition:opacity .4s}
 #bar[hidden]{display:none}#bar span{padding:6px 12px;background:rgba(8,34,45,.72);border-radius:4px;font-size:15px}
 body.locked #bar button{display:none}
-#stick{position:fixed;width:110px;height:110px;margin:-55px 0 0 -55px;border:2px solid rgba(253,243,220,.45);border-radius:50%;pointer-events:none;display:none}#stick i{position:absolute;left:33px;top:33px;width:40px;height:40px;border-radius:50%;background:rgba(253,243,220,.55)}
+#pad{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(22px,env(safe-area-inset-bottom));display:none;grid-template-columns:repeat(3,68px);grid-template-rows:repeat(2,68px);gap:6px;touch-action:none}
+body.touch.playing #pad{display:grid}
+#pad,#bar,#cover{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#pad button{padding:0;display:grid;place-items:center;border-radius:12px;background:rgba(8,34,45,.62);touch-action:none;pointer-events:none}
+#pad button.on{background:var(--glow);color:#2b1702;border-color:var(--glow)}
+#pad svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#pad [data-d=f]{grid-area:1/2}#pad [data-d=l]{grid-area:2/1}#pad [data-d=b]{grid-area:2/2}#pad [data-d=r]{grid-area:2/3}
+body.touch #bar{bottom:auto;top:max(14px,env(safe-area-inset-top))}
+@media (max-height:430px){#pad{grid-template-columns:repeat(3,58px);grid-template-rows:repeat(2,58px)}}
 @media (prefers-reduced-motion:reduce){#cover{transition:none}}
 </style></head><body>
 <canvas id="c" tabindex="0" aria-label="A snowy village at night that you can walk around"></canvas>
 <div id="cover"><h1>Snowy Village</h1><p id="msg">Lighting the lanterns…</p><div class="row"><button class="main" id="go" disabled>Walk around</button><button id="tour" disabled>Take the guided walk</button></div></div>
 <div id="bar" hidden><span id="help"></span><button id="home">Back to the start</button><button id="tour2">Guided walk</button></div>
-<div id="stick"><i></i></div>
+<div id="pad"><button data-d="f" aria-label="Walk forward"><svg viewBox="0 0 24 24"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button><button data-d="l" aria-label="Step left"><svg viewBox="0 0 24 24"><path d="M20 12H5M12 5l-7 7 7 7"/></svg></button><button data-d="b" aria-label="Walk backward"><svg viewBox="0 0 24 24"><path d="M12 4v15M5 12l7 7 7-7"/></svg></button><button data-d="r" aria-label="Step right"><svg viewBox="0 0 24 24"><path d="M4 12h15M12 5l7 7-7 7"/></svg></button></div>
 <script>
 "use strict";
 const $=i=>document.getElementById(i),cv=$("c"),META={"nv":430810,"ni":1261323,"lo":[-85.0,-75.0,-0.5781770944595337],"sz":[175.0,185.0,20.33220100402832],"al":[0.21,0.095,0.052,0.02,0.02,0.022,0.78,0.87,1.0,0.085,0.042,0.024,0.25,0.07,0.01,0.27,0.25,0.25,0.03,0.028,0.03,0.16,0.03,0.07,0.075,0.068,0.085,0.165,0.115,0.095,0.41,0.19,0.105,0.125,0.105,0.115,0.05,0.075,0.11,0.012,0.115,0.065,0.085,0.12,0.155,0.47,0.325,0.235,0.018,0.085,0.03,0.05,0.15,0.045,0.3,0.12,0.02,0.45,0.015,0.015,0.03,0.07,0.2,0.24,0.03,0.02,0.15,0.225,0.27,0.25,0.07,0.01,0.35,0.25,0.225,0.62,0.33,0.06,1.0,0.75,0.15,0.3,0.15,0.03,0.2,0.175,0.155,0.12,0.115,0.125,0.115,0.105,0.1,0.018,0.016,0.024,0.5,0.27,0.17,0.12,0.05,0.02,0.01,0.02,0.03,0.28,0.2,0.11],"kd":[2,0,3,2,5,0,0,2,0,1,0,1,0,2,1,0,0,0,6,4,2,2,0,6,0,4,6,2,0,0,0,0,0,0,0,0],"grid":{"w":270,"h":410,"s":0.1,"x":-9.5,"y":-11.5},"tour":[[0.2,-0.4],[0.6,4.2],[0.8,8.6],[2.1,12.5],[3.9,15.4],[5.6,18.0],[7.0,20.9],[7.6,23.6],[8.2,25.5],[10,25.85],[11.6,25.6],[12.7,24.4],[13.4,22.3],[13.85,18.5],[13.45,14.8],[13.0,11.2],[11.7,7.9],[9.4,6.4],[6.8,4.4],[5.6,1.6],[4.6,-2.2],[2.6,-5.6],[-0.6,-6.1],[-3.2,-3.9],[-2.4,-1.4],[0.2,-0.4]],"lamps":[[12.26,11.29,1.65,1.5],[12.67,14.7,1.65,1.5],[12.09,20.63,1.65,1.5],[10.37,26.8,1.65,1.5],[13.05,5.49,1.65,1.5],[12.99,25.49,1.81,1.5],[14.08,14.38,1.89,1.5],[-0.75,14.04,2.1,1.5],[2.01,20.1,1.88,1.5],[5.17,23.41,1.7,1.5],[9.01,18.91,1.87,1.5],[7.75,26.48,1.91,1.5],[-9.34,12.87,1.95,1.5],[-3.28,7.03,1.5,1.5],[-2.11,8.39,1.5,1.5],[-8.82,8.1,2.3,1.5],[10.4,9.06,2.04,1.5],[7.88,-2.42,1.85,1.5],[-1.31,-8.38,1.85,1.5],[-6.88,1.72,1.83,1.5],[3.17,9.02,0.75,1.5],[3.95,4.75,5.4,2.2],[4.15,8.75,3.5,1.7]],"moon":[0.2382,0.8143,0.5293]};
 const still=matchMedia("(prefers-reduced-motion:reduce)").matches,touch=matchMedia("(pointer:coarse)").matches;
+if(touch)document.body.classList.add("touch");
 const gl=cv.getContext("webgl2",{antialias:true,powerPreference:"high-performance"});
 const fail=t=>{$("msg").textContent=t};
 const NOISE=`float h3(vec3 p){p=fract(p*.3183099+vec3(.1,.17,.13));p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
@@ -75,7 +84,7 @@ const G=META.grid,cell=(x,y)=>{const i=Math.floor((x-G.x)/G.s),j=Math.floor((y-G
 const hgt=v=>(v-1)/200,can=(x,y)=>{const v=cell(x,y);return v&&Math.abs(hgt(v)-S.g)<.31};
 S.g=0;
 function step(dx,dy){const n=Math.max(1,Math.ceil(Math.hypot(dx,dy)/.05));dx/=n;dy/=n;for(let i=0;i<n;i++){if(can(S.x+dx,S.y+dy)){S.x+=dx;S.y+=dy}else if(can(S.x+dx,S.y))S.x+=dx;else if(can(S.x,S.y+dy))S.y+=dy;else break;S.g=hgt(cell(S.x,S.y))}}
-const key={};let joy=null,look=null;
+const key={};let look=null;const pad={f:0,b:0,l:0,r:0};
 const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+r]*b[c*4+k];o[c*4+r]=s}return o};
 function inv(m){const a=[...m],n=4,I=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1];for(let i=0;i<n;i++){let p=i;for(let r=i;r<n;r++)if(Math.abs(a[i*4+r])>Math.abs(a[i*4+p]))p=r;for(let c=0;c<n;c++){[a[c*4+i],a[c*4+p]]=[a[c*4+p],a[c*4+i]];[I[c*4+i],I[c*4+p]]=[I[c*4+p],I[c*4+i]]}const d=a[i*4+i];for(let c=0;c<n;c++){a[c*4+i]/=d;I[c*4+i]/=d}for(let r=0;r<n;r++)if(r!=i){const f=a[i*4+r];for(let c=0;c<n;c++){a[c*4+r]-=f*a[c*4+i];I[c*4+r]-=f*I[c*4+i]}}}return new Float32Array(I)}
 const TP=META.tour,seg=[];let TL=0;for(let i=0;i<TP.length-1;i++){const l=Math.hypot(TP[i+1][0]-TP[i][0],TP[i+1][1]-TP[i][1]);seg.push([TL,l]);TL+=l}
@@ -98,11 +107,11 @@ async function load(){
  A(pos,0,3,gl.UNSIGNED_SHORT,true);A(nm,1,4,gl.UNSIGNED_BYTE,true);A(uv,2,2,gl.SHORT,false);A(li,3,4,gl.UNSIGNED_BYTE,true);const e=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,e);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
  vs=gl.createVertexArray();gl.bindVertexArray(vs);const f=new Float32Array(nS*4).map(Math.random);A(f,0,4,gl.FLOAT,false);
  vg=gl.createVertexArray();gl.bindVertexArray(vg);nG=META.lamps.length;A(new Float32Array(META.lamps.flat()),0,4,gl.FLOAT,false);gl.bindVertexArray(null);
- S.g=hgt(cell(S.x,S.y)||1);ready=true;$("msg").textContent=touch?"A snowy village on a moonlit night. Drag on the left to walk and on the right to look around.":"A snowy village on a moonlit night. Walk up the lane, find the alley, and follow it back to the well.";$("go").disabled=$("tour").disabled=false;requestAnimationFrame(frame)}
+ S.g=hgt(cell(S.x,S.y)||1);ready=true;$("msg").textContent=touch?"A snowy village on a moonlit night. Hold the arrows to walk or sidestep, and drag anywhere else to look around.":"A snowy village on a moonlit night. Walk up the lane, find the alley, and follow it back to the well.";$("go").disabled=$("tour").disabled=false;requestAnimationFrame(frame)}
 function frame(T){requestAnimationFrame(frame);T/=1000;const dt=Math.min(.05,T-last||.016);last=T;if(document.hidden)return;
  if(playing&&T>4){slow=slow*.96+(dt>.03?1:0)*.04;if(slow>.7&&qual>.5){qual-=.17;slow=0}}
  const dpr=Math.min(devicePixelRatio||1,touch?1.6:2)*qual,w=Math.round(innerWidth*dpr),h=Math.round(innerHeight*dpr);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}
- let mx=0,my=0;if(playing){my=(key.KeyW||key.ArrowUp?1:0)-(key.KeyS||key.ArrowDown?1:0);mx=(key.KeyD?1:0)-(key.KeyA?1:0);const tn=(key.ArrowRight||key.KeyE?1:0)-(key.ArrowLeft||key.KeyQ?1:0);S.yaw+=tn*dt*1.7;if(joy){mx+=joy.x;my-=joy.y}}
+ let mx=0,my=0;if(playing){my=(key.KeyW||key.ArrowUp?1:0)-(key.KeyS||key.ArrowDown?1:0);mx=(key.KeyD?1:0)-(key.KeyA?1:0);const tn=(key.ArrowRight||key.KeyE?1:0)-(key.ArrowLeft||key.KeyQ?1:0);S.yaw+=tn*dt*1.7;mx+=pad.r-pad.l;my+=pad.f-pad.b}
  if(tour>=0&&(mx||my))endTour();
  if(tour>=0){tour+=dt*1.25;const a=along(tour),b=along(tour+2.6);S.x=a[0];S.y=a[1];const v=cell(S.x,S.y);if(v)S.g=hgt(v);let ty=Math.atan2(b[0]-a[0],b[1]-a[1]),d=ty-S.yaw;d=Math.atan2(Math.sin(d),Math.cos(d));S.yaw+=d*Math.min(1,dt*1.6);S.pitch+=(.10-S.pitch)*dt;bob+=dt*1.25;if(tour>TL)endTour()}
  else{const l=Math.hypot(mx,my);if(l>1){mx/=l;my/=l}const sp=key.ShiftLeft||key.ShiftRight?4.4:2.3,c=Math.cos(S.yaw),s=Math.sin(S.yaw),k=1-Math.exp(-dt*9);S.vx+=((mx*c+my*s)*sp-S.vx)*k;S.vy+=((my*c-mx*s)*sp-S.vy)*k;const ox=S.x,oy=S.y;if(Math.hypot(S.vx,S.vy)>.01)step(S.vx*dt,S.vy*dt);bob+=Math.hypot(S.x-ox,S.y-oy)}
@@ -116,10 +125,10 @@ function frame(T){requestAnimationFrame(frame);T/=1000;const dt=Math.min(.05,T-l
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);const px=h*ft;
  gl.useProgram(P4.p);gl.uniformMatrix4fv(P4.u.vp,false,vp);gl.uniform1f(P4.u.t,t);gl.uniform1f(P4.u.px,px*.5);gl.bindVertexArray(vg);gl.drawArrays(gl.POINTS,0,nG);
  gl.useProgram(P3.p);gl.uniformMatrix4fv(P3.u.vp,false,vp);gl.uniform3fv(P3.u.eye,eye);gl.uniform1f(P3.u.t,t);gl.uniform1f(P3.u.px,px);gl.bindVertexArray(vs);gl.drawArrays(gl.POINTS,0,nS);window.__f=(window.__f||0)+1}
-const HELP=touch?"Left side: walk. Right side: look.":"W A S D to walk, mouse to look, Shift to hurry, Esc for the menu";
-function begin(){playing=true;$("cover").classList.add("off");$("bar").hidden=false;$("help").textContent=HELP;cv.focus();clearTimeout(stopT);if(!touch)stopT=setTimeout(()=>{if(tour<0&&document.pointerLockElement)$("bar").hidden=true},7000)}
+const HELP=touch?"Hold the arrows to walk. Drag to look around.":"W A S D to walk, mouse to look, Shift to hurry, Esc for the menu";
+function begin(){playing=true;document.body.classList.add("playing");$("cover").classList.add("off");$("bar").hidden=false;$("help").textContent=HELP;cv.focus();clearTimeout(stopT);if(!touch)stopT=setTimeout(()=>{if(tour<0&&document.pointerLockElement)$("bar").hidden=true},7000)}
 function lock(){if(!touch&&cv.requestPointerLock){try{const r=cv.requestPointerLock();if(r&&r.catch)r.catch(()=>{$("help").textContent="W A S D to walk, drag to look, Shift to hurry"})}catch(e){}}}
-function startTour(){begin();if(document.exitPointerLock&&document.pointerLockElement)document.exitPointerLock();S.vx=S.vy=0;tour=0;$("help").textContent=touch?"Guided walk. Tap to take over.":"Guided walk. Press W A S D or click to take over."}
+function startTour(){begin();if(document.exitPointerLock&&document.pointerLockElement)document.exitPointerLock();S.vx=S.vy=0;tour=0;$("help").textContent=touch?"Guided walk. Tap the scene or an arrow to take over.":"Guided walk. Press W A S D or click to take over."}
 function endTour(){tour=-1;S.vx=S.vy=0;if(!cell(S.x,S.y)){S.x=START.x;S.y=START.y}S.g=hgt(cell(S.x,S.y)||1);$("help").textContent=HELP}
 $("go").onclick=()=>{begin();lock()};$("tour").onclick=$("tour2").onclick=startTour;
 $("home").onclick=()=>{tour=-1;Object.assign(S,START);S.g=hgt(cell(S.x,S.y)||1);cv.focus()};
@@ -127,9 +136,18 @@ document.addEventListener("pointerlockchange",()=>{const on=document.pointerLock
 document.addEventListener("mousemove",e=>{if(document.pointerLockElement===cv)turn(e.movementX,e.movementY,.0021)});
 function turn(x,y,k){if(Math.abs(x)>400||Math.abs(y)>400)return;S.yaw+=x*k;S.pitch=Math.max(-1.35,Math.min(1.35,S.pitch-y*k))}
 addEventListener("keydown",e=>{if(e.target.tagName==="BUTTON"&&(e.code==="Enter"||e.code==="Space"))return;key[e.code]=true;if(playing&&/^Arrow|Space/.test(e.code))e.preventDefault()});addEventListener("keyup",e=>{key[e.code]=false});addEventListener("blur",()=>{for(const k in key)key[k]=false});
-cv.addEventListener("pointerdown",e=>{if(!playing)return;if(tour>=0)endTour();if(e.pointerType==="mouse"){lock();look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.004}}else if(e.clientX<innerWidth*.45&&!joy){joy={id:e.pointerId,ox:e.clientX,oy:e.clientY,x:0,y:0};const s=$("stick");s.style.display="block";s.style.left=e.clientX+"px";s.style.top=e.clientY+"px";s.firstChild.style.transform=""}else look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.0052};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
-cv.addEventListener("pointermove",e=>{if(joy&&e.pointerId===joy.id){let x=(e.clientX-joy.ox)/50,y=(e.clientY-joy.oy)/50,l=Math.hypot(x,y);if(l>1){x/=l;y/=l}joy.x=x;joy.y=y;$("stick").firstChild.style.transform=`translate(${x*36}px,${y*36}px)`}else if(look&&e.pointerId===look.id&&document.pointerLockElement!==cv){turn(e.clientX-look.x,e.clientY-look.y,look.k);look.x=e.clientX;look.y=e.clientY}});
-for(const t of["pointerup","pointercancel"])cv.addEventListener(t,e=>{if(joy&&e.pointerId===joy.id){joy=null;$("stick").style.display="none"}if(look&&e.pointerId===look.id)look=null});
-window.__v={S,cell,step,can,START,get tour(){return tour},set:(x,y,yaw,p)=>{S.x=x;S.y=y;S.yaw=yaw;S.pitch=p??.09;S.g=hgt(cell(x,y)||1);S.h=S.g}};
+cv.addEventListener("pointerdown",e=>{if(!playing)return;if(tour>=0)endTour();if(e.pointerType==="mouse"){lock();look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.004}}else{document.body.classList.add("touch");look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.0052}};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener("pointermove",e=>{if(look&&e.pointerId===look.id&&document.pointerLockElement!==cv){turn(e.clientX-look.x,e.clientY-look.y,look.k);look.x=e.clientX;look.y=e.clientY}});
+for(const t of["pointerup","pointercancel"])cv.addEventListener(t,e=>{if(look&&e.pointerId===look.id)look=null});
+// Arrow pad: each finger presses whatever it is over, so a thumb can slide between arrows.
+// The empty corners beside the forward arrow walk diagonally.
+const padEl=$("pad"),fingers=new Map();
+function padAt(e){const r=padEl.getBoundingClientRect(),c=Math.max(0,Math.min(2,Math.floor((e.clientX-r.left)/r.width*3))),top=e.clientY<r.top+r.height/2;return top?["fl","f","fr"][c]:["l","b","r"][c]}
+function padShow(){const all=[...fingers.values()].join("");for(const b of padEl.children){const d=b.dataset.d;pad[d]=all.includes(d)?1:0;b.classList.toggle("on",!!pad[d])}}
+padEl.addEventListener("pointerdown",e=>{e.preventDefault();fingers.set(e.pointerId,padAt(e));try{padEl.setPointerCapture(e.pointerId)}catch(_){}padShow()});
+padEl.addEventListener("pointermove",e=>{if(fingers.has(e.pointerId)){fingers.set(e.pointerId,padAt(e));padShow()}});
+for(const t of["pointerup","pointercancel","lostpointercapture"])padEl.addEventListener(t,e=>{if(fingers.delete(e.pointerId))padShow()});
+addEventListener("blur",()=>{fingers.clear();padShow()});document.addEventListener("contextmenu",e=>{if(document.body.classList.contains("touch"))e.preventDefault()});
+window.__v={pad,S,cell,step,can,START,get tour(){return tour},set:(x,y,yaw,p)=>{S.x=x;S.y=y;S.yaw=yaw;S.pitch=p??.09;S.g=hgt(cell(x,y)||1);S.h=S.g}};
 load().catch(e=>{console.error(e);fail("The village couldn't load in this browser. Try an up-to-date Chrome, Edge, Firefox or Safari.")});
 </script></body></html>
