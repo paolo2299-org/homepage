@@ -114,7 +114,7 @@ function frame(T){requestAnimationFrame(frame);T/=1000;const dt=Math.min(.05,T-l
  let mx=0,my=0;if(playing){my=(key.KeyW||key.ArrowUp?1:0)-(key.KeyS||key.ArrowDown?1:0);mx=(key.KeyD?1:0)-(key.KeyA?1:0);const tn=(key.ArrowRight||key.KeyE?1:0)-(key.ArrowLeft||key.KeyQ?1:0);S.yaw+=tn*dt*1.7;mx+=pad.r-pad.l;my+=pad.f-pad.b}
  if(tour>=0&&(mx||my))endTour();
  if(tour>=0){tour+=dt*1.25;const a=along(tour),b=along(tour+2.6);S.x=a[0];S.y=a[1];const v=cell(S.x,S.y);if(v)S.g=hgt(v);let ty=Math.atan2(b[0]-a[0],b[1]-a[1]),d=ty-S.yaw;d=Math.atan2(Math.sin(d),Math.cos(d));S.yaw+=d*Math.min(1,dt*1.6);S.pitch+=(.10-S.pitch)*dt;bob+=dt*1.25;if(tour>TL)endTour()}
- else{const l=Math.hypot(mx,my);if(l>1){mx/=l;my/=l}const sp=key.ShiftLeft||key.ShiftRight?4.4:2.3,c=Math.cos(S.yaw),s=Math.sin(S.yaw),k=1-Math.exp(-dt*9);S.vx+=((mx*c+my*s)*sp-S.vx)*k;S.vy+=((my*c-mx*s)*sp-S.vy)*k;const ox=S.x,oy=S.y;if(Math.hypot(S.vx,S.vy)>.01)step(S.vx*dt,S.vy*dt);bob+=Math.hypot(S.x-ox,S.y-oy)}
+ else{const l=Math.hypot(mx,my);if(l>1){mx/=l;my/=l}const sp=pad.f||pad.b||pad.l||pad.r?1.4:key.ShiftLeft||key.ShiftRight?4.4:2.3,c=Math.cos(S.yaw),s=Math.sin(S.yaw),k=1-Math.exp(-dt*9);S.vx+=((mx*c+my*s)*sp-S.vx)*k;S.vy+=((my*c-mx*s)*sp-S.vy)*k;const ox=S.x,oy=S.y;if(Math.hypot(S.vx,S.vy)>.01)step(S.vx*dt,S.vy*dt);bob+=Math.hypot(S.x-ox,S.y-oy)}
  S.h+=(S.g-S.h)*(1-Math.exp(-dt*11));const ez=S.h+1.62+(still?0:Math.sin(bob*4.4)*.022),eye=[S.x,S.y,ez];
  const asp=w/h,fv=asp>1?1.08:1.25,ft=1/Math.tan(fv/2),n=.07,F=420,pr=new Float32Array([ft/asp,0,0,0,0,ft,0,0,0,0,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0]);
  const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sq=Math.sin(S.pitch),R=[cy,-sy,0],D=[sy*cp,cy*cp,sq],U=[-sy*sq,-cy*sq,cp],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
