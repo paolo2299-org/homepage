@@ -1,5 +1,23 @@
 [
   {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "An update on OpenAI\u2019s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "date": "2026-12-22"
+  },
+  {
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
     "source": "OpenAI",
@@ -54,8 +72,8 @@
     "date": "2026-12-18"
   },
   {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
     "source": "OpenAI",
     "date": "2026-12-18"
   },
@@ -66,8 +84,8 @@
     "date": "2026-12-18"
   },
   {
-    "title": "Market beyond your means",
-    "url": "https://openai.com/index/market-beyond-your-means",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
     "source": "OpenAI",
     "date": "2026-12-18"
   },
@@ -96,14 +114,14 @@
     "date": "2026-12-16"
   },
   {
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
@@ -144,12 +162,6 @@
     "date": "2026-12-14"
   },
   {
-    "title": "How teams across MIXI build software with Codex",
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "source": "OpenAI",
-    "date": "2026-12-14"
-  },
-  {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "source": "OpenAI",
@@ -158,6 +170,12 @@
   {
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
     "source": "OpenAI",
     "date": "2026-12-14"
   },
@@ -360,32 +378,20 @@
     "date": "2026-11-24"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
     "title": "How iFood scales coding agents across 15,000 repositories",
     "url": "https://openai.com/business/customer-stories/ifood",
     "source": "OpenAI",
     "date": "2026-11-24"
   },
   {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "source": "OpenAI",
+    "date": "2026-11-24"
+  },
+  {
     "title": "OpenAI and Cisco introduce Shirudo",
     "url": "https://openai.com/index/introducing-shirudo",
-    "source": "OpenAI",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Connected intelligence for in-house legal",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "source": "OpenAI",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "source": "OpenAI",
     "date": "2026-11-23"
   }
