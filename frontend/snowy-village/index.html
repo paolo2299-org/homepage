@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Snowy Village</title><meta name="description" content="A snowy storybook village at night that you can walk around in your browser.">
+<style>
+:root{--ink:#fdf3dc;--night:#0b2a36;--glow:#ffc65a;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--night);overflow:hidden;color:var(--ink);font:16px/1.5 Georgia,"Iowan Old Style","Times New Roman",serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+#cover{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:max(28px,env(safe-area-inset-top)) max(6vw,24px) max(7vh,32px);background:linear-gradient(to top,rgba(5,22,30,.93),rgba(5,22,30,.5) 38%,rgba(5,22,30,0) 72%);transition:opacity .6s}
+#cover.off{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
+h1{margin:0;font-size:clamp(38px,7vw,84px);font-weight:400;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0;max-width:46ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+button{font:inherit;color:var(--ink);background:rgba(8,34,45,.78);border:1px solid rgba(253,243,220,.38);border-radius:4px;padding:11px 20px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--glow)}button:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+button.main{background:var(--glow);color:#2b1702;border-color:var(--glow)}button:disabled{opacity:.6;cursor:default}
+#bar{position:fixed;left:max(16px,env(safe-area-inset-left));right:16px;bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:10px;flex-wrap:wrap;align-items:center;transition:opacity .4s}
+#bar[hidden]{display:none}#bar span{padding:6px 12px;background:rgba(8,34,45,.72);border-radius:4px;font-size:15px}
+body.locked #bar button{display:none}
+#stick{position:fixed;width:110px;height:110px;margin:-55px 0 0 -55px;border:2px solid rgba(253,243,220,.45);border-radius:50%;pointer-events:none;display:none}#stick i{position:absolute;left:33px;top:33px;width:40px;height:40px;border-radius:50%;background:rgba(253,243,220,.55)}
+@media (prefers-reduced-motion:reduce){#cover{transition:none}}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="A snowy village at night that you can walk around"></canvas>
+<div id="cover"><h1>Snowy Village</h1><p id="msg">Lighting the lanterns…</p><div class="row"><button class="main" id="go" disabled>Walk around</button><button id="tour" disabled>Take the guided walk</button></div></div>
+<div id="bar" hidden><span id="help"></span><button id="home">Back to the start</button><button id="tour2">Guided walk</button></div>
+<div id="stick"><i></i></div>
+<script>
+"use strict";
+const $=i=>document.getElementById(i),cv=$("c"),META={"nv":430810,"ni":1261323,"lo":[-85.0,-75.0,-0.5781770944595337],"sz":[175.0,185.0,20.33220100402832],"al":[0.21,0.095,0.052,0.02,0.02,0.022,0.78,0.87,1.0,0.085,0.042,0.024,0.25,0.07,0.01,0.27,0.25,0.25,0.03,0.028,0.03,0.16,0.03,0.07,0.075,0.068,0.085,0.165,0.115,0.095,0.41,0.19,0.105,0.125,0.105,0.115,0.05,0.075,0.11,0.012,0.115,0.065,0.085,0.12,0.155,0.47,0.325,0.235,0.018,0.085,0.03,0.05,0.15,0.045,0.3,0.12,0.02,0.45,0.015,0.015,0.03,0.07,0.2,0.24,0.03,0.02,0.15,0.225,0.27,0.25,0.07,0.01,0.35,0.25,0.225,0.62,0.33,0.06,1.0,0.75,0.15,0.3,0.15,0.03,0.2,0.175,0.155,0.12,0.115,0.125,0.115,0.105,0.1,0.018,0.016,0.024,0.5,0.27,0.17,0.12,0.05,0.02,0.01,0.02,0.03,0.28,0.2,0.11],"kd":[2,0,3,2,5,0,0,2,0,1,0,1,0,2,1,0,0,0,6,4,2,2,0,6,0,4,6,2,0,0,0,0,0,0,0,0],"grid":{"w":270,"h":410,"s":0.1,"x":-9.5,"y":-11.5},"tour":[[0.2,-0.4],[0.6,4.2],[0.8,8.6],[2.1,12.5],[3.9,15.4],[5.6,18.0],[7.0,20.9],[7.6,23.6],[8.2,25.5],[10,25.85],[11.6,25.6],[12.7,24.4],[13.4,22.3],[13.85,18.5],[13.45,14.8],[13.0,11.2],[11.7,7.9],[9.4,6.4],[6.8,4.4],[5.6,1.6],[4.6,-2.2],[2.6,-5.6],[-0.6,-6.1],[-3.2,-3.9],[-2.4,-1.4],[0.2,-0.4]],"lamps":[[12.26,11.29,1.65,1.5],[12.67,14.7,1.65,1.5],[12.09,20.63,1.65,1.5],[10.37,26.8,1.65,1.5],[13.05,5.49,1.65,1.5],[12.99,25.49,1.81,1.5],[14.08,14.38,1.89,1.5],[-0.75,14.04,2.1,1.5],[2.01,20.1,1.88,1.5],[5.17,23.41,1.7,1.5],[9.01,18.91,1.87,1.5],[7.75,26.48,1.91,1.5],[-9.34,12.87,1.95,1.5],[-3.28,7.03,1.5,1.5],[-2.11,8.39,1.5,1.5],[-8.82,8.1,2.3,1.5],[10.4,9.06,2.04,1.5],[7.88,-2.42,1.85,1.5],[-1.31,-8.38,1.85,1.5],[-6.88,1.72,1.83,1.5],[3.17,9.02,0.75,1.5],[3.95,4.75,5.4,2.2],[4.15,8.75,3.5,1.7]],"moon":[0.2382,0.8143,0.5293]};
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches,touch=matchMedia("(pointer:coarse)").matches;
+const gl=cv.getContext("webgl2",{antialias:true,powerPreference:"high-performance"});
+const fail=t=>{$("msg").textContent=t};
+const NOISE=`float h3(vec3 p){p=fract(p*.3183099+vec3(.1,.17,.13));p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float n3(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float fb(vec3 p){return n3(p)*.55+n3(p*2.1+3.)*.29+n3(p*4.3+7.)*.16;}
+vec3 srgb(vec3 c){c=max(c,0.);return mix(c*12.92,1.055*pow(c,vec3(1./2.4))-.055,step(.0031308,c));}
+const vec3 MIST=vec3(.028,.105,.135);`;
+const VS=`#version 300 es
+precision highp float;layout(location=0)in vec3 p;layout(location=1)in vec4 n;layout(location=2)in vec2 uv;layout(location=3)in vec4 l;
+uniform mat4 vp;uniform vec3 lo,sz;out vec3 wp,nn,li;out vec2 q;flat out int m;
+void main(){wp=lo+p*sz;nn=n.xyz*2.-1.;m=int(n.w*255.+.5);q=uv/200.;li=l.rgb*l.rgb*3.;gl_Position=vp*vec4(wp,1);}`;
+const FS=`#version 300 es
+precision highp float;in vec3 wp,nn,li;in vec2 q;flat in int m;uniform vec3 eye,al[40];uniform int kd[40];uniform float t;out vec4 o;${NOISE}
+void main(){vec3 V=eye-wp;float d=length(V);V/=d;vec3 N=normalize(nn);if(dot(N,V)<0.)N=-N;int k=kd[m];vec3 a=al[m],c;float fm=.92;
+if(k==5){float r=clamp((distance(q,vec2(0,.55))/1.15-.12)/.88,0.,1.);c=1.15*(r<.43?mix(vec3(1,.74,.22),vec3(1,.48,.075),r/.43):mix(vec3(1,.48,.075),vec3(.8,.2,.018),(r-.43)/.57));c*=.94+.10*n3(vec3(q*3.,floor(t*1.5)*.0));fm=.5;}
+else if(k==6){c=m==23?vec3(.95,.475,.095):vec3(1.7,1.15,.3);if(m==18)c*=.75+.35*sin(t*1.7+h3(floor(wp*6.))*40.);fm=.5;}
+else{float v=fb(wp*1.7);
+ if(k==1){vec2 b=q/vec2(.62,.30);b.x+=.5*mod(floor(b.y),2.);vec2 id=floor(b),f=fract(b)*vec2(.62,.30);vec2 e=min(f,vec2(.62,.30)-f);float w=fwidth(q.x)+fwidth(q.y);float g=smoothstep(.006-w*.3,.020+w*.6,min(e.x,e.y));float r=h3(vec3(id,3.));a*=mix(vec3(.74,.76,.82),vec3(1.22,1.18,1.14),r)*mix(vec3(.62,.62,.7),vec3(1.38,1.34,1.25),smoothstep(.3,.7,v));a*=mix(.5,1.,mix(g,.93,clamp(w*9.-.3,0.,1.)));}
+ else if(k==2){float g=fb(vec3(q.x*11.,q.y*1.3,floor(wp.x)));a*=mix(vec3(.55,.55,.62),vec3(1.45,1.38,1.28),smoothstep(.28,.72,g));}
+ else if(k==3){a*=mix(vec3(.88,.88,.94),vec3(1.04,1.03,1.),smoothstep(.3,.7,v));}
+ else a*=mix(vec3(.62,.62,.7),vec3(1.38,1.34,1.25),smoothstep(.32,.68,v));
+ c=a*li;vec3 R=reflect(-V,N);
+ if(k==3){float s=h3(floor(wp*90.));c+=li*step(.9965,s)*smoothstep(9.,2.,d)*pow(max(0.,sin(s*900.+dot(V,vec3(40.,33.,21.)))),6.)*1.4;c+=li*vec3(.05,.08,.1)*pow(1.-max(0.,dot(N,V)),3.);}
+ if(k==4){float s=pow(max(0.,dot(R,normalize(vec3(-.5,-.6,.6)))),24.);c+=li*s*1.3+a*.06+vec3(1.,.7,.3)*pow(max(0.,dot(N,V)),30.)*.25*li;}}
+float f=(1.-exp(-max(0.,d-9.)*.021))*fm;c=mix(c,MIST,f);c+=(h3(vec3(gl_FragCoord.xy,1.))-.5)/255.;o=vec4(srgb(c),1);}`;
+const SV=`#version 300 es
+precision highp float;uniform mat4 iv;out vec3 d;void main(){vec2 p=vec2((gl_VertexID&1)*4-1,(gl_VertexID>>1)*4-1);vec4 a=iv*vec4(p,1,1);d=a.xyz/a.w;gl_Position=vec4(p,.99999,1);}`;
+const SF=`#version 300 es
+precision highp float;in vec3 d;uniform vec3 moon;uniform float t;out vec4 o;${NOISE}
+void main(){vec3 r=normalize(d);float z=max(0.,r.z);vec3 c=z<.38?mix(MIST,vec3(.012,.07,.105),z/.38):mix(vec3(.012,.07,.105),vec3(.003,.022,.045),min(1.,(z-.38)/.57));
+float a=acos(clamp(dot(r,moon),-1.,1.)),R=.097;c+=vec3(.16,.62,.68)*(.62*exp(-max(0.,a-R)*19.)+.10*exp(-max(0.,a-R)*5.));
+vec3 g=floor(r*110.);float s=h3(g);if(s>.9975&&r.z>.12&&a>R*1.3){float q=length(fract(r*110.)-.5);c+=vec3(.55,.8,.9)*smoothstep(.34,.0,q)*(.55+.45*sin(t*1.3+s*9000.));}
+float e=smoothstep(R,R-.0025,a);vec3 l=(r-moon)/R;float v=fb(l*1.5+vec3(4.,1.,2.));c=mix(c,mix(vec3(.36,.72,.76),vec3(.84,1.,.98),smoothstep(.36,.6,v)),e);
+o=vec4(srgb(c+(h3(vec3(gl_FragCoord.xy,2.))-.5)/255.),1);}`;
+const PV=`#version 300 es
+precision highp float;layout(location=0)in vec4 p;uniform mat4 vp;uniform vec3 eye;uniform float t,px;out float a;
+void main(){vec3 B=vec3(24.,24.,13.);vec3 w=p.xyz*B;w.z-=t*(.75+p.w*.7);w.xy+=vec2(sin(t*.7+p.w*50.),cos(t*.55+p.w*70.))*.35+vec2(t*.22,0.);w=mod(w-eye+B*.5,B)-B*.5+eye;if(w.z<.0){gl_Position=vec4(2,2,2,1);return;}gl_Position=vp*vec4(w,1);float d=gl_Position.w;gl_PointSize=clamp(px*(.010+.012*p.w)/d,1.2,14.);a=smoothstep(.35,1.2,d)*smoothstep(12.5,7.,d)*.85;}`;
+const PF=`#version 300 es
+precision highp float;in float a;out vec4 o;void main(){float r=length(gl_PointCoord-.5);o=vec4(.86,.95,1.,1.)*a*smoothstep(.5,.15,r);}`;
+const GV=`#version 300 es
+precision highp float;layout(location=0)in vec4 p;uniform mat4 vp;uniform float t,px;out float a;void main(){gl_Position=vp*vec4(p.xyz,1);float d=gl_Position.w;gl_Position.z-=.35*gl_Position.w/max(d,1.);gl_PointSize=clamp(px*p.w/d,2.,460.);a=(.92+.08*sin(t*7.+p.x*9.)*sin(t*3.1+p.y*5.))*smoothstep(.3,1.6,d)*exp(-d*.018);}`;
+const GF=`#version 300 es
+precision highp float;in float a;out vec4 o;void main(){float r=length(gl_PointCoord-.5)*2.;float g=max(0.,1.-r);o=vec4(1.,.56,.18,0.)*g*g*g*a*.42;}`;
+function prog(v,f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));const u={};for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){const n=gl.getActiveUniform(p,i).name.replace("[0]","");u[n]=gl.getUniformLocation(p,n)}return{p,u}}
+let S={x:0,y:-.4,h:0,yaw:0,pitch:.09,vx:0,vy:0},grid,ready=false,playing=false,tour=-1,bob=0,stopT=0;const START={...S};
+const G=META.grid,cell=(x,y)=>{const i=Math.floor((x-G.x)/G.s),j=Math.floor((y-G.y)/G.s);return i<0||j<0||i>=G.w||j>=G.h?0:grid[j*G.w+i]};
+const hgt=v=>(v-1)/200,can=(x,y)=>{const v=cell(x,y);return v&&Math.abs(hgt(v)-S.g)<.31};
+S.g=0;
+function step(dx,dy){const n=Math.max(1,Math.ceil(Math.hypot(dx,dy)/.05));dx/=n;dy/=n;for(let i=0;i<n;i++){if(can(S.x+dx,S.y+dy)){S.x+=dx;S.y+=dy}else if(can(S.x+dx,S.y))S.x+=dx;else if(can(S.x,S.y+dy))S.y+=dy;else break;S.g=hgt(cell(S.x,S.y))}}
+const key={};let joy=null,look=null;
+const mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+r]*b[c*4+k];o[c*4+r]=s}return o};
+function inv(m){const a=[...m],n=4,I=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1];for(let i=0;i<n;i++){let p=i;for(let r=i;r<n;r++)if(Math.abs(a[i*4+r])>Math.abs(a[i*4+p]))p=r;for(let c=0;c<n;c++){[a[c*4+i],a[c*4+p]]=[a[c*4+p],a[c*4+i]];[I[c*4+i],I[c*4+p]]=[I[c*4+p],I[c*4+i]]}const d=a[i*4+i];for(let c=0;c<n;c++){a[c*4+i]/=d;I[c*4+i]/=d}for(let r=0;r<n;r++)if(r!=i){const f=a[i*4+r];for(let c=0;c<n;c++){a[c*4+r]-=f*a[c*4+i];I[c*4+r]-=f*I[c*4+i]}}}return new Float32Array(I)}
+const TP=META.tour,seg=[];let TL=0;for(let i=0;i<TP.length-1;i++){const l=Math.hypot(TP[i+1][0]-TP[i][0],TP[i+1][1]-TP[i][1]);seg.push([TL,l]);TL+=l}
+function along(d){d=((d%TL)+TL)%TL;let i=seg.findIndex(s=>d<s[0]+s[1]);if(i<0)i=seg.length-1;const f=(d-seg[i][0])/seg[i][1],N=TP.length-1,g=k=>TP[((k%N)+N)%N],[a,b,c,e]=[g(i-1),g(i),g(i+1),g(i+2)];return[0,1].map(k=>.5*(2*b[k]+(c[k]-a[k])*f+(2*a[k]-5*b[k]+4*c[k]-e[k])*f*f+(3*b[k]-a[k]-3*c[k]+e[k])*f*f*f))}
+let P1,P2,P3,P4,va,vs,vg,nI,nS=3200,nG,last=0,qual=1,slow=0;
+async function load(){
+ if(!gl)return fail("This browser can't show the village because WebGL 2 is switched off or missing. Try an up-to-date Chrome, Edge, Firefox or Safari.");
+ const res=await fetch("village.bin");if(!res.ok)throw Error("village.bin: "+res.status);
+ const buf=await new Response(res.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+ // columns were split for compression: rebuild
+ const nv=META.nv;nI=META.ni;let o=0;const un16=(n,d)=>{const a=new Uint8Array(buf,o,n),b=new Uint8Array(buf,o+n,n),r=new Uint16Array(n);o+=2*n;let p=0;for(let i=0;i<n;i++){let v=a[i]|b[i]<<8;if(d){v=(v+p)&65535;p=v}r[i]=v}return r};
+ const xs=[un16(nv,1),un16(nv,1),un16(nv,1)],pos=new Uint16Array(nv*4);for(let k=0;k<3;k++)for(let i=0;i<nv;i++)pos[i*4+k]=xs[k][i];
+ const nm=new Uint8Array(nv*4);for(let k=0;k<4;k++){const a=new Uint8Array(buf,o,nv);o+=nv;for(let i=0;i<nv;i++)nm[i*4+k]=a[i]}
+ const uv=new Int16Array(nv*2);for(let k=0;k<2;k++){const a=un16(nv,1);for(let i=0;i<nv;i++)uv[i*2+k]=a[i]}
+ const li=new Uint8Array(nv*4);for(let k=0;k<3;k++){const a=new Uint8Array(buf,o,nv);o+=nv;for(let i=0;i<nv;i++)li[i*4+k]=a[i]}
+ const ix=new Uint32Array(nI);{const b=[0,1,2].map(k=>new Uint8Array(buf,o+k*nI,nI));o+=3*nI;let hi=0;for(let i=0;i<nI;i++){const v=b[0][i]|b[1][i]<<8|b[2][i]<<16;ix[i]=hi-v;if(v===0)hi++}}
+ grid=new Uint8Array(buf.slice(o,o+G.w*G.h));
+ P1=prog(VS,FS);P2=prog(SV,SF);P3=prog(PV,PF);P4=prog(GV,GF);
+ va=gl.createVertexArray();gl.bindVertexArray(va);const A=(d,l,n,t,norm)=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,t,norm,l===0&&t===gl.UNSIGNED_SHORT?8:0,0)};
+ A(pos,0,3,gl.UNSIGNED_SHORT,true);A(nm,1,4,gl.UNSIGNED_BYTE,true);A(uv,2,2,gl.SHORT,false);A(li,3,4,gl.UNSIGNED_BYTE,true);const e=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,e);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
+ vs=gl.createVertexArray();gl.bindVertexArray(vs);const f=new Float32Array(nS*4).map(Math.random);A(f,0,4,gl.FLOAT,false);
+ vg=gl.createVertexArray();gl.bindVertexArray(vg);nG=META.lamps.length;A(new Float32Array(META.lamps.flat()),0,4,gl.FLOAT,false);gl.bindVertexArray(null);
+ S.g=hgt(cell(S.x,S.y)||1);ready=true;$("msg").textContent=touch?"A snowy village on a moonlit night. Drag on the left to walk and on the right to look around.":"A snowy village on a moonlit night. Walk up the lane, find the alley, and follow it back to the well.";$("go").disabled=$("tour").disabled=false;requestAnimationFrame(frame)}
+function frame(T){requestAnimationFrame(frame);T/=1000;const dt=Math.min(.05,T-last||.016);last=T;if(document.hidden)return;
+ if(playing&&T>4){slow=slow*.96+(dt>.03?1:0)*.04;if(slow>.7&&qual>.5){qual-=.17;slow=0}}
+ const dpr=Math.min(devicePixelRatio||1,touch?1.6:2)*qual,w=Math.round(innerWidth*dpr),h=Math.round(innerHeight*dpr);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}
+ let mx=0,my=0;if(playing){my=(key.KeyW||key.ArrowUp?1:0)-(key.KeyS||key.ArrowDown?1:0);mx=(key.KeyD?1:0)-(key.KeyA?1:0);const tn=(key.ArrowRight||key.KeyE?1:0)-(key.ArrowLeft||key.KeyQ?1:0);S.yaw+=tn*dt*1.7;if(joy){mx+=joy.x;my-=joy.y}}
+ if(tour>=0&&(mx||my))endTour();
+ if(tour>=0){tour+=dt*1.25;const a=along(tour),b=along(tour+2.6);S.x=a[0];S.y=a[1];const v=cell(S.x,S.y);if(v)S.g=hgt(v);let ty=Math.atan2(b[0]-a[0],b[1]-a[1]),d=ty-S.yaw;d=Math.atan2(Math.sin(d),Math.cos(d));S.yaw+=d*Math.min(1,dt*1.6);S.pitch+=(.10-S.pitch)*dt;bob+=dt*1.25;if(tour>TL)endTour()}
+ else{const l=Math.hypot(mx,my);if(l>1){mx/=l;my/=l}const sp=key.ShiftLeft||key.ShiftRight?4.4:2.3,c=Math.cos(S.yaw),s=Math.sin(S.yaw),k=1-Math.exp(-dt*9);S.vx+=((mx*c+my*s)*sp-S.vx)*k;S.vy+=((my*c-mx*s)*sp-S.vy)*k;const ox=S.x,oy=S.y;if(Math.hypot(S.vx,S.vy)>.01)step(S.vx*dt,S.vy*dt);bob+=Math.hypot(S.x-ox,S.y-oy)}
+ S.h+=(S.g-S.h)*(1-Math.exp(-dt*11));const ez=S.h+1.62+(still?0:Math.sin(bob*4.4)*.022),eye=[S.x,S.y,ez];
+ const asp=w/h,fv=asp>1?1.08:1.25,ft=1/Math.tan(fv/2),n=.07,F=420,pr=new Float32Array([ft/asp,0,0,0,0,ft,0,0,0,0,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0]);
+ const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sq=Math.sin(S.pitch),R=[cy,-sy,0],D=[sy*cp,cy*cp,sq],U=[-sy*sq,-cy*sq,cp],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+ const view=new Float32Array([R[0],U[0],-D[0],0,R[1],U[1],-D[1],0,R[2],U[2],-D[2],0,-dot(R,eye),-dot(U,eye),dot(D,eye),1]),rot=view.slice();rot[12]=rot[13]=rot[14]=0;const vp=mul(pr,view),t=still?T*.35:T;
+ gl.viewport(0,0,w,h);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.BLEND);gl.depthMask(true);
+ gl.useProgram(P1.p);gl.uniformMatrix4fv(P1.u.vp,false,vp);gl.uniform3fv(P1.u.lo,META.lo);gl.uniform3fv(P1.u.sz,META.sz);gl.uniform3fv(P1.u.eye,eye);gl.uniform1f(P1.u.t,t);gl.uniform3fv(P1.u.al,META.al);gl.uniform1iv(P1.u.kd,META.kd);gl.bindVertexArray(va);gl.drawElements(gl.TRIANGLES,nI,gl.UNSIGNED_INT,0);
+ gl.depthMask(false);gl.useProgram(P2.p);gl.uniformMatrix4fv(P2.u.iv,false,inv(mul(pr,rot)));gl.uniform3fv(P2.u.moon,META.moon);gl.uniform1f(P2.u.t,t);gl.bindVertexArray(vs);gl.drawArrays(gl.TRIANGLES,0,3);
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);const px=h*ft;
+ gl.useProgram(P4.p);gl.uniformMatrix4fv(P4.u.vp,false,vp);gl.uniform1f(P4.u.t,t);gl.uniform1f(P4.u.px,px*.5);gl.bindVertexArray(vg);gl.drawArrays(gl.POINTS,0,nG);
+ gl.useProgram(P3.p);gl.uniformMatrix4fv(P3.u.vp,false,vp);gl.uniform3fv(P3.u.eye,eye);gl.uniform1f(P3.u.t,t);gl.uniform1f(P3.u.px,px);gl.bindVertexArray(vs);gl.drawArrays(gl.POINTS,0,nS);window.__f=(window.__f||0)+1}
+const HELP=touch?"Left side: walk. Right side: look.":"W A S D to walk, mouse to look, Shift to hurry, Esc for the menu";
+function begin(){playing=true;$("cover").classList.add("off");$("bar").hidden=false;$("help").textContent=HELP;cv.focus();clearTimeout(stopT);if(!touch)stopT=setTimeout(()=>{if(tour<0&&document.pointerLockElement)$("bar").hidden=true},7000)}
+function lock(){if(!touch&&cv.requestPointerLock){try{const r=cv.requestPointerLock();if(r&&r.catch)r.catch(()=>{$("help").textContent="W A S D to walk, drag to look, Shift to hurry"})}catch(e){}}}
+function startTour(){begin();if(document.exitPointerLock&&document.pointerLockElement)document.exitPointerLock();S.vx=S.vy=0;tour=0;$("help").textContent=touch?"Guided walk. Tap to take over.":"Guided walk. Press W A S D or click to take over."}
+function endTour(){tour=-1;S.vx=S.vy=0;if(!cell(S.x,S.y)){S.x=START.x;S.y=START.y}S.g=hgt(cell(S.x,S.y)||1);$("help").textContent=HELP}
+$("go").onclick=()=>{begin();lock()};$("tour").onclick=$("tour2").onclick=startTour;
+$("home").onclick=()=>{tour=-1;Object.assign(S,START);S.g=hgt(cell(S.x,S.y)||1);cv.focus()};
+document.addEventListener("pointerlockchange",()=>{const on=document.pointerLockElement===cv;document.body.classList.toggle("locked",on);if(!on&&playing)$("bar").hidden=false;else if(on){clearTimeout(stopT);stopT=setTimeout(()=>{if(document.pointerLockElement)$("bar").hidden=true},7000)}});
+document.addEventListener("mousemove",e=>{if(document.pointerLockElement===cv)turn(e.movementX,e.movementY,.0021)});
+function turn(x,y,k){if(Math.abs(x)>400||Math.abs(y)>400)return;S.yaw+=x*k;S.pitch=Math.max(-1.35,Math.min(1.35,S.pitch-y*k))}
+addEventListener("keydown",e=>{if(e.target.tagName==="BUTTON"&&(e.code==="Enter"||e.code==="Space"))return;key[e.code]=true;if(playing&&/^Arrow|Space/.test(e.code))e.preventDefault()});addEventListener("keyup",e=>{key[e.code]=false});addEventListener("blur",()=>{for(const k in key)key[k]=false});
+cv.addEventListener("pointerdown",e=>{if(!playing)return;if(tour>=0)endTour();if(e.pointerType==="mouse"){lock();look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.004}}else if(e.clientX<innerWidth*.45&&!joy){joy={id:e.pointerId,ox:e.clientX,oy:e.clientY,x:0,y:0};const s=$("stick");s.style.display="block";s.style.left=e.clientX+"px";s.style.top=e.clientY+"px";s.firstChild.style.transform=""}else look={id:e.pointerId,x:e.clientX,y:e.clientY,k:.0052};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener("pointermove",e=>{if(joy&&e.pointerId===joy.id){let x=(e.clientX-joy.ox)/50,y=(e.clientY-joy.oy)/50,l=Math.hypot(x,y);if(l>1){x/=l;y/=l}joy.x=x;joy.y=y;$("stick").firstChild.style.transform=`translate(${x*36}px,${y*36}px)`}else if(look&&e.pointerId===look.id&&document.pointerLockElement!==cv){turn(e.clientX-look.x,e.clientY-look.y,look.k);look.x=e.clientX;look.y=e.clientY}});
+for(const t of["pointerup","pointercancel"])cv.addEventListener(t,e=>{if(joy&&e.pointerId===joy.id){joy=null;$("stick").style.display="none"}if(look&&e.pointerId===look.id)look=null});
+window.__v={S,cell,step,can,START,get tour(){return tour},set:(x,y,yaw,p)=>{S.x=x;S.y=y;S.yaw=yaw;S.pitch=p??.09;S.g=hgt(cell(x,y)||1);S.h=S.g}};
+load().catch(e=>{console.error(e);fail("The village couldn't load in this browser. Try an up-to-date Chrome, Edge, Firefox or Safari.")});
+</script></body></html>
