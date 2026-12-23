@@ -10,9 +10,8 @@ Personal website for `pdlawson.com`. A single static frontend served by Nginx. G
 ## Architecture & tech decisions
 
 ### Frontend
-- Plain HTML + CSS + vanilla JS — no framework, no npm
+- Plain HTML + vanilla JS — no framework, no npm
 - ES modules (`<script type="module">`) for splitting JS across files where needed
-- [Pico CSS v2](https://picocss.com) loaded from CDN for base styling
 - Deployed as a static site from an Nginx container on a VPS using host-side image polling
 - Images pushed to GitHub Container Registry (`ghcr.io`)
 
@@ -29,10 +28,3 @@ Personal website for `pdlawson.com`. A single static frontend served by Nginx. G
 - No frontend build step — edit static files directly
 - Follow `AGENTS.md` and `docs/local-development.md` for native development,
   managed worktrees, persistent servers and guarded cleanup.
-
-## CSS setup
-
-See `AGENTS.md` for a full description of the CSS setup. In brief:
-- All pages use Pico CSS v2 from CDN — no shared local stylesheet
-- Content wrapped in `<main class="container">` for layout
-- Custom CSS kept minimal; per-page overrides go in inline `<style>` blocks
