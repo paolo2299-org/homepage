@@ -1,5 +1,51 @@
 [
   {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "date": "2026-12-22",
+    "tags": [
+      "Product Launch",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "date": "2026-12-22",
+    "tags": [
+      "Opinion"
+    ]
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "date": "2026-12-22",
+    "tags": [
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "Claude",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "source": "Claude",
+    "date": "2026-12-21",
+    "tags": [
+      "Product Launch"
+    ]
+  },
+  {
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
     "source": "OpenAI",
@@ -43,6 +89,36 @@
     "date": "2026-12-21",
     "tags": [
       "Product Launch"
+    ]
+  },
+  {
+    "title": "Seven security projects for defenders to start now",
+    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+    "source": "Claude",
+    "date": "2026-12-18",
+    "tags": [
+      "Opinion",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+    "source": "Claude",
+    "date": "2026-12-18",
+    "tags": [
+      "Opinion",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+    "source": "Claude",
+    "date": "2026-12-18",
+    "tags": [
+      "Case Study",
+      "Enterprise"
     ]
   },
   {
@@ -109,6 +185,55 @@
     "date": "2026-12-18",
     "tags": [
       "Enterprise"
+    ]
+  },
+  {
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+    "source": "Claude",
+    "date": "2026-12-17",
+    "tags": [
+      "Enterprise",
+      "Product Launch"
+    ]
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+    "source": "Claude",
+    "date": "2026-12-17",
+    "tags": [
+      "Opinion",
+      "Case Study"
+    ]
+  },
+  {
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+    "source": "Claude",
+    "date": "2026-12-17",
+    "tags": [
+      "Case Study",
+      "Enterprise"
+    ]
+  },
+  {
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "source": "Claude",
+    "date": "2026-12-17",
+    "tags": [
+      "Opinion",
+      "Developer Tools"
+    ]
+  },
+  {
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "source": "Claude",
+    "date": "2026-12-17",
+    "tags": [
+      "Product Launch"
     ]
   },
   {
@@ -974,85 +1099,6 @@
     "tags": [
       "Case Study",
       "Enterprise"
-    ]
-  },
-  {
-    "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-    "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-    "source": "Claude",
-    "date": "2026-11-23",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-    "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-    "source": "Claude",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "The enterprise guide to securing coding agents",
-    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-    "source": "Claude",
-    "date": "2026-11-23",
-    "tags": [
-      "Enterprise",
-      "Agents"
-    ]
-  },
-  {
-    "title": "Introducing Claude Ship",
-    "url": "https://claude.com/resources/articles/introducing-claude-ship",
-    "source": "Claude",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "source": "OpenAI",
-    "date": "2026-11-23",
-    "tags": [
-      "Product Launch",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Connected intelligence for in-house legal",
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "source": "OpenAI",
-    "date": "2026-11-23",
-    "tags": [
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "source": "OpenAI",
-    "date": "2026-11-23",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "Introducing file slicing controls in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-    "source": "Google",
-    "date": "2026-11-23",
-    "tags": [
-      "Developer Tools",
-      "Product Launch"
     ]
   }
 ]
