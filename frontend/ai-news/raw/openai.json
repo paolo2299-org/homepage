@@ -1,5 +1,17 @@
 [
   {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "date": "2026-12-23"
+  },
+  {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "source": "OpenAI",
@@ -66,8 +78,8 @@
     "date": "2026-12-18"
   },
   {
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
     "source": "OpenAI",
     "date": "2026-12-18"
   },
@@ -84,8 +96,8 @@
     "date": "2026-12-18"
   },
   {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "url": "https://openai.com/business/customer-stories/qodo",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
     "source": "OpenAI",
     "date": "2026-12-18"
   },
@@ -114,14 +126,14 @@
     "date": "2026-12-16"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
   {
-    "title": "The judgement bubble",
-    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI",
     "date": "2026-12-15"
   },
@@ -370,29 +382,5 @@
     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
     "source": "OpenAI",
     "date": "2026-11-24"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "source": "OpenAI",
-    "date": "2026-11-23"
   }
 ]
