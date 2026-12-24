@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102e31">
+<title>Thorpe Park in Blender</title>
+<style>
+:root{color-scheme:light;--paper:#f7f4ec;--ink:#102e31;--muted:#486260;--rust:#b33e22;--orange:#f5a376;--edge:#ccd1c6;--serif:Georgia,"Times New Roman",serif;--gutter:max(5vw, (100% - 1370px)/2)}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,a{font:inherit;color:inherit}
+button,a{text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;border:0;padding:0;background:none}
+button:disabled{cursor:default;opacity:.4}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ee8c51;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex:none}
+img{display:block;width:100%;height:auto}
+[hidden]{display:none!important}
+.wrap{margin-inline:var(--gutter)}
+.row,.between,.link,.round{display:flex;align-items:center}
+.between{justify-content:space-between}
+h1,h2,h3,.title{font-family:var(--serif);font-weight:400;letter-spacing:-.048em;line-height:1.07}
+
+h2{font-size:clamp(35px,3.25vw,56px)}
+h3{font-size:clamp(26px,2.05vw,37px)}
+.link{font-size:14px;font-weight:550;gap:9px;line-height:1.3;min-height:44px}
+
+#banner{background:radial-gradient(ellipse at 62% 95%,#1d5454,transparent 74%),linear-gradient(105deg,#092d30,#103e40);color:var(--paper);overflow:hidden;position:relative;isolation:isolate}
+.track{position:absolute;bottom:0;left:0;width:100%;height:100%;z-index:-1;color:#77bbaf;opacity:.22;pointer-events:none}
+.story{display:grid;grid-template-columns:43% 57%;align-items:center;padding-block:clamp(30px,3.25vw,54px)}
+#heading{font-size:clamp(48px,6.2vw,96px);line-height:1.02}
+#heading span{display:block}
+#heading em{color:#ffb58b}
+#film{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;background:#092628;box-shadow:0 16px 40px -17px #020e11a8;border-radius:5px}
+#film iframe{display:block;width:100%;height:100%;border:none}
+#watch{grid-column:2;margin-top:12px;color:#ffb58b;text-decoration:underline;font-size:14px}
+#prompt{grid-column:2;margin-top:14px;font-size:14px;line-height:1.65}
+#prompt summary{cursor:pointer;list-style:none}
+#prompt summary::-webkit-details-marker{display:none}
+#prompt summary:focus-visible{outline:2px solid #ffb58b;outline-offset:4px}
+#prompt summary span{display:inline-flex;align-items:center;gap:7px;color:#ffb58b;font-weight:600}
+#prompt summary:hover span{text-decoration:underline;text-underline-offset:3px}
+#prompt summary span::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+#prompt[open] summary span::after{transform:translateY(2px) rotate(225deg)}
+#prompt .brief{margin-top:14px;padding:clamp(16px,2vw,30px);background:#092b2df5;border:1px solid #ffffff30;border-radius:5px;font-size:16px}
+#prompt p+p{margin-top:1em}
+#rail{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--edge);z-index:3}
+#tabs{display:flex;align-items:center;gap:0;position:relative}
+#strip{display:flex;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;gap:clamp(22px,2.15vw,42px);scroll-padding-inline:4px}
+#strip::-webkit-scrollbar{display:none}
+.area-tab{height:56px;display:inline-flex;align-items:center;gap:9px;white-space:nowrap;color:#415d58;font-size:14px;font-weight:550;position:relative;flex:none;padding-inline:1px}
+.area-tab:focus-visible{outline-offset:-4px}
+.area-tab svg{width:17px;height:17px}
+.area-tab[aria-current],.area-tab:hover{color:var(--rust)}
+.area-tab[aria-current]:after{content:"";position:absolute;height:3px;inset:auto 0 0;background:var(--rust)}
+#tab-all{margin-right:clamp(19px,2.1vw,40px)}
+.scroll{display:flex;align-items:center;justify-content:center;flex:none;width:40px;height:48px;background:var(--paper)}
+.scroll svg{height:18px;width:18px}
+.scroll:hover{color:var(--rust)}
+#forward{box-shadow:-16px 0 16px -6px var(--paper);z-index:1;margin-right:-9px;justify-content:flex-end;padding-right:6px}
+#back{box-shadow:16px 0 16px -6px var(--paper);z-index:1;margin-left:-14px}
+
+.area-tab[aria-current]{font-weight:600}
+#strip{flex:1}
+#strip .area-tab{scroll-margin-inline:10px}
+#browse{padding-bottom:38px}
+.area-section{scroll-margin-top:57px;padding-top:36px;outline:none}
+.area-section+.area-section{margin-top:64px;border-top:1px solid var(--ink)}
+.book-title{font-size:clamp(44px,4.6vw,76px);margin:0 0 26px;letter-spacing:-.046em}
+.chapter{margin-top:46px;padding-top:32px;border-top:1px solid var(--edge)}
+.chapter h3{font-size:clamp(31px,3vw,48px);text-wrap:balance;margin-bottom:25px}
+.chapter>.plate,.chapter>.wide{margin:0 0 38px}
+.chapter>:last-child{margin-bottom:0}
+.plate,.wide{scroll-margin-top:76px}
+.photo{display:block;overflow:hidden;background:#d5ddd1;position:relative}
+.photo picture{display:block}
+img[data-lazy]{visibility:hidden}
+.meta{display:block;font-size:13px;color:var(--muted);line-height:1.5;margin-top:5px}
+.pair{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px;align-items:start}
+figure .photo{width:100%;cursor:zoom-in;border-radius:0;background:#e2e9dc}
+figure .photo img{aspect-ratio:16/9;object-fit:contain}
+figure .photo:after{content:'↗';position:absolute;right:12px;bottom:12px;border-radius:50%;font-size:18px;line-height:34px;width:34px;background:#102e31da;color:white;opacity:0}
+figure .photo:hover:after,figure .photo:focus-visible:after{opacity:1}
+.ref .photo img{object-fit:contain;aspect-ratio:16/14.85;background:#e4e4dc}
+figcaption{padding-top:9px;line-height:1}
+.number{color:var(--rust);letter-spacing:.115em;text-transform:uppercase;font-size:11px;font-weight:700;flex-shrink:0}
+.ref .number{color:#25544f}
+@media(max-width:760px){
+ .book-title{font-size:clamp(38px,9.3vw,57px);margin-bottom:22px}
+ .pair{grid-template-columns:1fr;gap:14px}
+ .chapter{margin-top:31px;padding-top:23px}
+ .chapter>.plate,.chapter>.wide{margin-bottom:32px}
+ .chapter>:last-child{margin-bottom:0}
+ .chapter h3{font-size:clamp(29px,7.2vw,42px);margin-bottom:19px}
+ .ref .photo img{aspect-ratio:16/9}
+ figcaption{padding-top:5px}
+}
+
+#tail{margin-top:46px;padding-top:18px;border-top:1px solid var(--edge);display:flex;justify-content:flex-end}
+#tail a:hover{color:var(--rust)}
+.round{width:43px;height:43px;justify-content:center;border-radius:50%;border:1px solid #ffffff99;background:#0a282b50;color:white}
+.round:not(:disabled):hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+body:has(dialog[open]){overflow:hidden}
+dialog{padding:0;border:0;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#081f21bd}
+#enlarge{background:#0a2021;color:var(--paper);max-width:none;max-height:none;width:100%;height:100%;height:100dvh;overflow:hidden}
+#enlarge[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#zoomBar{gap:10px;padding:10px 3%;justify-content:flex-end;background:#0b2829}
+#zoomBar .round{width:39px;height:39px;border-color:#ffffff55}
+#zoomValue{font-size:14px;font-variant-numeric:tabular-nums;min-width:54px;text-align:center}
+#stage{width:100%;height:100%;overflow:hidden;position:relative;touch-action:pan-y;cursor:zoom-in}
+#stage img{height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;pointer-events:none}
+#stage.zoomed{touch-action:none;cursor:grab}
+#stage.dragging{cursor:grabbing}
+
+@media(max-width:880px){
+ .story{grid-template-columns:42% 58%}
+ #heading{font-size:6.3vw}
+}
+@media(max-width:760px){
+ .area-section{padding-top:24px;scroll-margin-top:56px}
+ .area-section+.area-section{margin-top:44px}
+ .area-tab{height:55px;font-size:13px;gap:6px}
+ #strip{gap:20px}
+ #back{width:28px;margin-left:-11px}
+ #forward{width:30px}
+ #tab-all{margin-right:16px}
+ .story{display:block;padding-block:26px}
+ #heading{font-size:clamp(29px,8.6vw,55px);margin-bottom:21px;letter-spacing:-.045em}
+ #heading span{display:inline}
+ .track{height:105%;width:190%;opacity:.14}
+}
+@media(max-width:670px){
+ :root{--gutter:5vw}
+ #zoomBar{gap:6px}
+}
+@media print{
+ #rail,#tail,dialog,#banner{display:none!important}
+ body{background:white}
+ .wrap{margin:0}
+ .plate,.wide{break-inside:avoid}
+ .chapter h3{break-after:avoid}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body id="all">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+</svg>
+
+<section id="banner" aria-labelledby="heading">
+ <svg class="track" aria-hidden="true" viewBox="0 0 1440 480" preserveAspectRatio="xMidYMax slice">
+  <defs>
+   <path id="rail-line" d="M-95 328C75 329 110 515 302 449S453 179 518 90C575 10 617 87 637 155S669 309 763 334C878 364 883 243 998 277S1080 476 1318 411Q1405 389 1500 292"/>
+   <pattern id="supports" x="0" y="0" width="48" height="420" patternUnits="userSpaceOnUse"><path d="M1 0v420M4 0v420" stroke-width="1"/></pattern>
+  </defs>
+  <path d="M-95 328C75 329 110 515 302 449S453 179 518 90C575 10 617 87 637 155S669 309 763 334C878 364 883 243 998 277S1080 476 1318 411Q1405 389 1500 292V500H-95Z" fill="url(#supports)" stroke="none" opacity=".55"/>
+  <use href="#rail-line" stroke-width="2.2"/>
+  <use href="#rail-line" y="10" stroke-width="1.8"/>
+  <use href="#rail-line" y="5" stroke-width="9" stroke-dasharray="1 8" stroke-linecap="butt"/>
+ </svg>
+ <div class="story wrap">
+  <h1 id="heading">Thorpe Park <span>in <em>Blender</em></span></h1>
+  <figure id="film">
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/cDLa0vOKztI?si=JYJ5GRjY92Bzo3TZ" title="Thorpe Park in Blender – Build and flythrough" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </figure>
+  <a id="watch" href="https://www.youtube.com/watch?v=cDLa0vOKztI" target="_blank" rel="noopener" hidden>Watch on YouTube ↗</a>
+  <details id="prompt">
+   <summary>Created using Blender and GPT-6.3 Astra. <span>See the prompt</span></summary>
+   <div class="brief">
+    <p>I want to create a high-quality, accurate and visually appealing 3D recreation of Thorpe Park in Blender. Build the entire park as it looked in summer 2024, starting from scratch.</p>
+    <p>The model should work equally well from the air and at guest height. From above, I want to see how the rides, paths, landscaping and surrounding lakes fit together. At ground level, I want to be able to walk from the turnstiles across the bridge, through the Dome and out into the park, recognising the buildings and catching glimpses of the rides where I’d expect to see them.</p>
+    <p>Think of a beautiful, polished, miniature theme park on a sunny summer afternoon. Use rich colours, warm sunlight, soft shadows, scattered white clouds, turquoise water with ripples and reflections, and lush, varied planting. I’m happy to sacrifice some photorealism for visual appeal while keeping the geography and architecture accurate.</p>
+    <p>Start by inspecting the References directory in this workspace. Use the OpenStreetMap extract, aerial imagery and photographs to establish the shorelines, terrain, paths and building footprints. Research each area online before modelling it. Check ride dimensions and track layouts against planning documents, construction photos and guest footage where available. Keep source credits and distinguish measurements from visual estimates.</p>
+    <p>Use Amity Speedway and Stealth as the benchmark. Get the launch, top hat, airtime hill and return right, down to the track cross-section, supports, bracing and footings. Then stand at the tyre entrance and check the view towards the station. Pay attention to the signs, queue fencing, paving, themed vehicles and the relationship with Tidal Wave.</p>
+    <p>Work out through Amity Cove, Amity Beach and Big Easy Boulevard to the Dome, entrance and Shark Cabins. Give the spaces between rides as much care as the rides themselves. Check what a guest sees around each corner, from the cinema frontage to the planting along the water’s edge.</p>
+    <p>Once the scale, materials and level of detail are established, use subagents to build Lost City and Swarm Island in parallel. Integrate their work and check the joins from both sides. Continue through The Jungle, The Dock Yard, SAW Island, Old Town and Fearless Valley, working in parallel wherever the areas are independent.</p>
+    <p>Use Blender’s Python API, real-world metric dimensions and a shared coordinate system. Keep the geometry editable, organise collections by area and attraction, and instance repeated assets. Save the scripts, source data and versioned milestones so I can rebuild or refine any part of the park.</p>
+    <p>Work through all the milestones autonomously. Compare your renders with real photographs, correct obvious discrepancies and check the whole park again once everything is together. Deliver one editable Blender scene, a park-wide aerial render and guest-height stills alongside their references for each area. Briefly note anything that remains approximate.</p>
+   </div>
+  </details>
+ </div>
+</section>
+<nav id="rail" aria-label="Gallery areas">
+ <div class="wrap" id="tabs">
+  <button class="scroll" id="back" aria-label="Show earlier tabs" hidden><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+  <div id="strip"></div>
+  <button class="scroll" id="forward" aria-label="Show later tabs" hidden><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+ </div>
+</nav>
+<main class="wrap" id="browse">
+ <div id="collection"></div>
+ <div id="tail"><a href="#all" class="link"><svg aria-hidden="true"><use href="#i-up"/></svg>Back to top</a></div>
+</main>
+<dialog id="enlarge" aria-label="Image detail">
+ <div class="row" id="zoomBar">
+  <a class="round" id="save" download aria-label="Save image" title="Save image"><svg aria-hidden="true"><use href="#i-download"/></svg></a>
+  <button class="round" id="minus" aria-label="Zoom out"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+  <button id="zoomValue" aria-label="Reset zoom">100%</button>
+  <button class="round" id="plus" aria-label="Zoom in"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+  <button class="round" id="closeZoom" aria-label="Close" autofocus><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+ </div>
+ <button id="stage" aria-label="Toggle zoom"><img id="detailImage" alt="" draggable="false"></button>
+</dialog>
+<noscript>This gallery needs JavaScript to display the images.</noscript>
+<script>
+'use strict';
+const {areas,stills,sizes,preview}={"areas":[{"slug":"entrance","name":"Entrance & Dome","cover":181,"groups":[["At the gate",[180,181,182,183,185,187]],["The causeway",[200,203]],["Shark Cabins",[204,205,206]],["Inside the Dome",[190,191,192,193,194,195,198,199,197]],["The lower gallery",[44,43]]]},{"slug":"beach","name":"Amity Beach","cover":61,"groups":[["The lido & Depth Charge",[60,61,42,45]],["The boardwalk",[213,211,212,214,215]]]},{"slug":"cove","name":"Amity Cove","cover":56,"groups":[["Tidal Wave",[67,38,39,56,14,40]],["Storm Surge",[53]],["Amity high street",[216,217,218,219]],["Flying Fish",[68,234]]]},{"slug":"speedway","name":"Amity Speedway","cover":46,"groups":[["Stealth · The plaza",[11,46,2,4,5,54]],["Stealth · Race Control",[31,15,57,242]],["Stealth · The top hat",[3,231,243,21,23,17]],["Sunken Gardens",[221,220,222]]]},{"slug":"boulevard","name":"Big Easy Boulevard","cover":34,"groups":[["Dobble Tea Party & Big Easy Bumpers",[30,32,52,49]],["Sunset Cinema to Detonator",[34,35,36]]]},{"slug":"lost-city","name":"Lost City","cover":235,"groups":[["The midway",[70,77,78,79,80]],["Colossus · The temple",[71,84,81,83]],["Colossus · The inversions",[73,235,237,72,87]]]},{"slug":"swarm","name":"Swarm Island","cover":240,"groups":[["The crossing",[91,92]],["The Swarm · The wreck",[106,239,93,99]],["The Swarm · The church",[104,98]],["The Swarm · The water turn",[96,240,97,103]]]},{"slug":"jungle","name":"The Jungle","cover":236,"groups":[["Nemesis Inferno · The volcano",[110,111,112,113,118]],["Nemesis Inferno · Inverted track",[115,119,236,238]],["Rumba Rapids",[121,123,233]]]},{"slug":"dock-yard","name":"The Dock Yard","cover":139,"groups":[["Ghost Train & The Walking Dead",[139,140]],["Camden Junction",[143,145]]]},{"slug":"saw","name":"SAW Island","cover":241,"groups":[["SAW · The mill yard",[126,127,128,129,130]],["SAW · The lift and drop",[138,241,136,131,132]],["The Thorpe Belle",[134]]]},{"slug":"old-town","name":"Old Town","cover":165,"groups":[["Canada Creek",[169,170]],["Samurai",[166,165,167,168]]]},{"slug":"fearless","name":"Fearless Valley","cover":232,"groups":[["Hyperia · The approach",[150,160,161,162]],["Hyperia · The station",[159,158]],["Hyperia · Across the lake",[152,155,232,157]]]}],"stills":{"30":{"id":30,"title":"Boulevard to the Dome"},"31":{"id":31,"title":"Race control"},"32":{"id":32,"title":"Tea Party","ref":"r32"},"34":{"id":34,"title":"Sunset Cinema","ref":"r34"},"35":{"id":35,"title":"CandyPips corner"},"36":{"id":36,"title":"Detonator","ref":"r36"},"38":{"id":38,"title":"The water tower","ref":"r38"},"39":{"id":39,"title":"The cannery"},"40":{"id":40,"title":"Tidal Wave entrance","ref":"r40"},"42":{"id":42,"title":"Four abreast","ref":"r42"},"43":{"id":43,"title":"Dome approach"},"44":{"id":44,"title":"Below the gallery","ref":"r44"},"45":{"id":45,"title":"Beach towards the tower"},"46":{"id":46,"title":"Speedway gate","ref":"r46"},"49":{"id":49,"title":"The boulevard at eye level"},"52":{"id":52,"title":"Bumper lanes","ref":"r52"},"53":{"id":53,"title":"Storm Surge","ref":"r53"},"54":{"id":54,"title":"The queue garden"},"56":{"id":56,"title":"From the splash bridge","ref":"r56"},"57":{"id":57,"title":"Dispatch gates"},"60":{"id":60,"title":"Amity Beach","ref":"r60"},"61":{"id":61,"title":"Depth Charge across the pool","ref":"r61"},"67":{"id":67,"title":"Speedway and Cove"},"2":{"id":2,"title":"Through the tyre","ref":"r46"},"103":{"id":103,"title":"Water turn"},"104":{"id":104,"title":"The lychgate","ref":"r104"},"106":{"id":106,"title":"Under the engines","ref":"r106"},"68":{"id":68,"title":"Flying Fish entrance","ref":"r68"},"70":{"id":70,"title":"From Colossus to the island"},"71":{"id":71,"title":"Colossus · the lost city"},"72":{"id":72,"title":"Colossus · cobra roll","ref":"r72"},"73":{"id":73,"title":"Colossus · vertical loop","ref":"r73"},"77":{"id":77,"title":"Rush · above the midway","ref":"r77"},"78":{"id":78,"title":"Vortex · the eight-point star","ref":"r78"},"79":{"id":79,"title":"Quantum · sun gate","ref":"r79"},"80":{"id":80,"title":"Zodiac · over the trees","ref":"r80"},"81":{"id":81,"title":"The Shop · summer stars","ref":"r81"},"83":{"id":83,"title":"The temple platform"},"84":{"id":84,"title":"Colossus · the ten-loop gate","ref":"r84"},"87":{"id":87,"title":"The heartline","ref":"r87"},"91":{"id":91,"title":"Swarm Island from the lagoon"},"92":{"id":92,"title":"Over the bridge","ref":"r92"},"93":{"id":93,"title":"Flight path"},"96":{"id":96,"title":"The coastguard","ref":"r96"},"97":{"id":97,"title":"The billboard","ref":"r97"},"98":{"id":98,"title":"The church","ref":"r98"},"99":{"id":99,"title":"Swarm Supplies","ref":"r99"},"3":{"id":3,"title":"Top hat","ref":"r3"},"110":{"id":110,"title":"From the Jungle to SAW Island"},"111":{"id":111,"title":"Nemesis Inferno · the lift and loop"},"112":{"id":112,"title":"The volcano","ref":"r112"},"113":{"id":113,"title":"The fiery gateway","ref":"r113"},"115":{"id":115,"title":"The inverted loop","ref":"r115"},"118":{"id":118,"title":"The Inferno Shop","ref":"r118"},"119":{"id":119,"title":"Above the interlock","ref":"r119"},"121":{"id":121,"title":"Rumba Rapids · the green stairs","ref":"r121"},"123":{"id":123,"title":"At the top of the raft lift","ref":"r123"},"126":{"id":126,"title":"SAW Island"},"127":{"id":127,"title":"The sawmill","ref":"r127"},"128":{"id":128,"title":"Face your fears","ref":"r128"},"129":{"id":129,"title":"SAW Store","ref":"r129"},"130":{"id":130,"title":"Chain and flywheel","ref":"r130"},"131":{"id":131,"title":"Below the blades","ref":"r131"},"132":{"id":132,"title":"The Immelmann","ref":"r132"},"134":{"id":134,"title":"The Thorpe Belle","ref":"r134"},"136":{"id":136,"title":"Freefall","ref":"r136"},"138":{"id":138,"title":"Dispatch gates","ref":"r138"},"139":{"id":139,"title":"The gates of Thorpe Junction","ref":"r139"},"140":{"id":140,"title":"Through the Safe Zone","ref":"r140"},"143":{"id":143,"title":"Camden Junction"},"145":{"id":145,"title":"At the Banana Ride","ref":"r145"},"4":{"id":4,"title":"On air","ref":"r4"},"150":{"id":150,"title":"Fearless Valley from the lake"},"152":{"id":152,"title":"The lift and the stall"},"155":{"id":155,"title":"Over the water run","ref":"r155"},"157":{"id":157,"title":"From the western shore","ref":"r157"},"158":{"id":158,"title":"Hyperia · the platform","ref":"r158"},"159":{"id":159,"title":"The transfer bend","ref":"r159"},"160":{"id":160,"title":"The winged entrance","ref":"r160"},"161":{"id":161,"title":"The Hyporium","ref":"r161"},"162":{"id":162,"title":"Cloud 9 Treats","ref":"r162"},"165":{"id":165,"title":"Samurai and the skyline","ref":"r165"},"166":{"id":166,"title":"Beneath the Samurai sign","ref":"r166"},"167":{"id":167,"title":"The six arms","ref":"r167"},"168":{"id":168,"title":"Over the control cabin"},"169":{"id":169,"title":"Canada Creek · flame grill","ref":"r169"},"170":{"id":170,"title":"Canada Creek · by the cedars","ref":"r170"},"5":{"id":5,"title":"Starting grid"},"180":{"id":180,"title":"The hotel and arrival from Abbey Lake"},"181":{"id":181,"title":"Through the park arch","ref":"r181"},"182":{"id":182,"title":"Admission at the gatehouse","ref":"r182"},"183":{"id":183,"title":"Coaster murals and the golden screen","ref":"r183"},"185":{"id":185,"title":"The shutter pavilions","ref":"r185"},"187":{"id":187,"title":"Through to the causeway"},"190":{"id":190,"title":"The Dome · bridge threshold","ref":"r190"},"191":{"id":191,"title":"The Dome · into the park"},"192":{"id":192,"title":"Vibes and the Coffee Shack","ref":"r192"},"193":{"id":193,"title":"The Island Shop","ref":"r193"},"194":{"id":194,"title":"The Coffee Shack","ref":"r194"},"195":{"id":195,"title":"Vibes · at the bar","ref":"r195"},"197":{"id":197,"title":"Through the gallery"},"198":{"id":198,"title":"Arcade and photo collection","ref":"r198"},"199":{"id":199,"title":"Dome · the radial roof"},"200":{"id":200,"title":"Scream louder","ref":"r200"},"203":{"id":203,"title":"The final span","ref":"r203"},"204":{"id":204,"title":"The cabin branch","ref":"r204"},"205":{"id":205,"title":"Through the jaws","ref":"r205"},"206":{"id":206,"title":"Check-in","ref":"r206"},"211":{"id":211,"title":"High Striker","ref":"r211"},"212":{"id":212,"title":"Six abreast","ref":"r212"},"213":{"id":213,"title":"The Amity boardwalk"},"214":{"id":214,"title":"Donut Factory","ref":"r214"},"215":{"id":215,"title":"Beach refill point"},"216":{"id":216,"title":"Amity Hotel · above the verandah","ref":"r216"},"217":{"id":217,"title":"The Megastore · Amity Cove","ref":"r217"},"218":{"id":218,"title":"Scoop Shop · on the Speedway","ref":"r218"},"219":{"id":219,"title":"Burger King · Amity","ref":"r219"},"220":{"id":220,"title":"Sunken Gardens · the east walk"},"221":{"id":221,"title":"Above the rose beds"},"222":{"id":222,"title":"Summer colour"},"231":{"id":231,"title":"Stealth · the crown"},"232":{"id":232,"title":"Hyperia · the water run","ref":"r155"},"233":{"id":233,"title":"Rumba Rapids · carried by the current","ref":"r233"},"234":{"id":234,"title":"Flying Fish · under power","ref":"r68"},"235":{"id":235,"title":"Colossus · tracking the train","ref":"r73"},"236":{"id":236,"title":"Inferno · tracking the train","ref":"r119"},"237":{"id":237,"title":"Colossus · front row"},"238":{"id":238,"title":"Inferno · front row"},"239":{"id":239,"title":"Through the wreck","ref":"r106"},"240":{"id":240,"title":"Wing over water","ref":"r96"},"241":{"id":241,"title":"Beneath the chain","ref":"r136"},"242":{"id":242,"title":"Racing the clock"},"243":{"id":243,"title":"At the brink"},"11":{"id":11,"title":"Above the launch"},"14":{"id":14,"title":"Splash bridge"},"15":{"id":15,"title":"Loading platform","ref":"r15"},"17":{"id":17,"title":"Speedway survey","ref":"r17"},"21":{"id":21,"title":"Sweep from the garden"},"23":{"id":23,"title":"Two crests from the garden","ref":"r23"}},"sizes":{"30":[576,1120,2304],"31":[576,1120,1920],"32":[576,1120,1920],"r32":[576,960,1440],"34":[576,1120,1920],"r34":[576,960,1440],"35":[576,1120,1920],"36":[576,1120,1920],"r36":[576,960,1440],"38":[576,1120,1920],"r38":[384,720,800],"39":[576,1120,1920],"40":[576,1120,1920],"r40":[576,960,1200],"42":[576,1120,1920],"r42":[576,960,1440],"43":[576,1120,1920],"44":[576,1120,1920],"r44":[576,960,1440],"45":[576,1120,1920],"46":[576,1120,1920],"r46":[576,960,1440],"49":[576,1120,1920],"52":[576,1120,1920],"r52":[576,960,1440],"53":[576,1120,1920],"r53":[576,960,1200],"54":[576,1120,1920],"56":[576,1120,1920],"r56":[576,960,1200],"57":[576,1120,1920],"60":[576,1120,1920],"r60":[432,810,1080],"61":[576,1120,1920],"r61":[576,960,1440],"67":[576,1120,2304],"2":[576,1120,2048],"103":[576,1120,1664],"104":[576,1120,1664],"r104":[576,960,1200],"106":[576,1120,1664],"r106":[576,960,1200],"68":[576,1120,1664],"r68":[576,960,1200],"70":[576,1120,2048],"71":[576,1120,2048],"72":[576,1120,1664],"r72":[576,960,1200],"73":[576,1120,1664],"r73":[386,640,640],"77":[576,1120,1664],"r77":[576,960,1200],"78":[576,1120,1664],"r78":[576,800,800],"79":[576,1120,1664],"r79":[576,960,1200],"80":[576,1120,1664],"r80":[576,960,1000],"81":[576,1120,1664],"r81":[576,960,1440],"83":[576,1120,1664],"84":[576,1120,1664],"r84":[576,960,1200],"87":[576,1120,1664],"r87":[384,720,800],"91":[576,1120,2048],"92":[576,1120,1664],"r92":[576,960,1200],"93":[576,1120,1664],"96":[576,1120,1664],"r96":[576,960,1200],"97":[576,1120,1664],"r97":[576,960,1440],"98":[576,1120,1664],"r98":[576,960,1200],"99":[576,1120,1664],"r99":[576,960,1440],"3":[576,1120,2048],"r3":[576,700,700],"110":[576,1120,1600],"111":[576,1120,1600],"112":[576,1120,1600],"r112":[576,960,1440],"113":[576,1120,1600],"r113":[576,960,1200],"115":[576,1120,1600],"r115":[410,711,711],"118":[576,1120,1600],"r118":[576,960,1280],"119":[576,1120,1600],"r119":[576,960,1440],"121":[576,1120,1600],"r121":[576,960,1280],"123":[576,1120,1600],"r123":[576,960,1440],"126":[576,1120,1600],"127":[576,1120,1600],"r127":[576,960,1200],"128":[576,1120,1600],"r128":[576,960,1200],"129":[576,1120,1600],"r129":[576,960,1200],"130":[576,1120,1600],"r130":[477,894,993],"131":[576,1120,1600],"r131":[576,960,1200],"132":[576,1120,1600],"r132":[576,960,1200],"134":[576,1120,1600],"r134":[576,960,1400],"136":[576,1120,1600],"r136":[385,723,803],"138":[576,1120,1600],"r138":[576,960,1200],"139":[576,1120,1600],"r139":[432,810,1080],"140":[576,1120,1600],"r140":[576,960,1200],"143":[576,1120,1600],"145":[576,1120,1600],"r145":[576,960,1440],"4":[576,1120,2048],"r4":[640,640],"150":[576,1120,1600],"152":[576,1120,1600],"155":[576,1120,1600],"r155":[576,960,1440],"157":[576,1120,1600],"r157":[576,960,1440],"158":[576,1120,1600],"r158":[576,960,1440],"159":[576,1120,1600],"r159":[576,960,1440],"160":[576,1120,1600],"r160":[576,960,1440],"161":[576,1120,1600],"r161":[576,960,1440],"162":[576,1120,1600],"r162":[576,960,1440],"165":[576,1120,1600],"r165":[576,960,1400],"166":[576,1120,1600],"r166":[576,960,1400],"167":[576,1120,1600],"r167":[576,960,1400],"168":[576,1120,1600],"169":[576,1120,1600],"r169":[576,960,1280],"170":[576,1120,1600],"r170":[576,960,1280],"5":[576,1120,2048],"180":[576,1120,1600],"181":[576,1120,1600],"r181":[576,960,1280],"182":[576,1120,1600],"r182":[576,960,1440],"183":[576,1120,1600],"r183":[576,960,1280],"185":[576,1120,1600],"r185":[576,960,1280],"187":[576,1120,1600],"190":[576,1120,1600],"r190":[576,960,1280],"191":[576,1120,1600],"192":[576,1120,1600],"r192":[576,960,1200],"193":[576,1120,1600],"r193":[576,960,1280],"194":[576,1120,1600],"r194":[576,960,1280],"195":[576,1120,1600],"r195":[576,960,1200],"197":[576,1120,1600],"198":[576,1120,1600],"r198":[576,960,1280],"199":[576,1120,1600],"200":[576,1120,1600],"r200":[576,960,1280],"203":[576,1120,1600],"r203":[576,960,1280],"204":[576,1120,1600],"r204":[576,960,1440],"205":[576,1120,1600],"r205":[576,960,1440],"206":[576,1120,1600],"r206":[576,960,1440],"211":[576,1120,1600],"r211":[576,960,1440],"212":[576,1120,1600],"r212":[576,960,1440],"213":[576,1120,1600],"214":[576,1120,1600],"r214":[576,960,1066],"215":[576,1120,1600],"216":[576,1120,1600],"r216":[576,960,1440],"217":[576,1120,1600],"r217":[576,960,1440],"218":[576,1120,1600],"r218":[576,960,1440],"219":[576,1120,1600],"r219":[576,960,1440],"220":[576,1120,1600],"221":[576,1120,1600],"222":[576,1120,1600],"231":[576,1120,1600],"232":[576,1120,1600],"233":[576,1120,1600],"r233":[576,960,1440],"234":[576,1120,1600],"235":[576,1120,1600],"236":[576,1120,1600],"237":[576,1120,1600],"238":[576,1120,1600],"239":[576,1120,1600],"240":[576,1120,1600],"241":[576,1120,1600],"242":[576,1120,1600],"243":[576,1120,1600],"11":[576,1120,2048],"14":[576,1120,2048],"15":[576,1120,2048],"r15":[576,960,1440],"17":[576,1120,2048],"r17":[576,960,1100],"21":[576,1120,2048],"23":[576,1120,2048],"r23":[576,960,1440]},"preview":"avif"};
+const $=id=>document.getElementById(id);
+const icon=name=>'<svg aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+
+const wrap=(i,n)=>(i%n+n)%n;
+
+// Local files may lack the HTTP referrer required by the YouTube player.
+if(location.protocol==='file:') $('watch').hidden=false;
+
+const imagePath=(key,w)=>'gallery-assets/'+key+'-'+w+'.webp';
+const imageURL=key=>imagePath(key,sizes[key].at(-1));
+function picture(key,title,layout){
+ const img='<img data-lazy="'+key+'" data-layout="'+layout+'" decoding="async" draggable="false" alt="'+esc(title)+'">';
+ return '<picture><source type="image/'+preview+'">'+img+'</picture>';
+}
+// Keep faraway photos out of the request queue, even on long section jumps.
+// CSS reserves the space for every plate before its source is assigned.
+function loadImage(img){
+ const key=img.dataset.lazy;
+ if(!key)return;
+ const widths=sizes[key];
+ const source=img.previousElementSibling;
+ const screenWidths=widths.slice(0,-1);
+ const col={wide:90,model:56,ref:34}[img.dataset.layout];
+ source.sizes='(max-width:760px) 90vw, (min-width:1523px) '+Math.ceil(col*15.23)+'px, '+col+'vw';
+ source.srcset=screenWidths.map(w=>'gallery-assets/'+key+'-'+w+'.'+preview+' '+w+'w').join(', ');
+ img.src=imageURL(key);
+ delete img.dataset.lazy;
+}
+function loader(root,margin){
+ if(!('IntersectionObserver' in window))return null;
+ return new IntersectionObserver((entries,observer)=>{
+  for(const entry of entries)if(entry.isIntersecting&&entry.target.isConnected){
+   loadImage(entry.target);
+   observer.unobserve(entry.target);
+  }
+ },{root,rootMargin:margin});
+}
+function watch(container,observer){
+ for(const img of container.querySelectorAll('img[data-lazy]')){
+  if(observer)observer.observe(img);
+  else {img.loading='lazy';loadImage(img)}
+ }
+}
+const photos=loader(null,'-12px 0px 240px');
+
+function plate(i){
+ const s=stills[i];
+ function frame(ref){
+  const key=ref?s.ref:i,kind=ref?'Reference':'Blender';
+  const layout=ref?'ref':s.ref?'model':'wide';
+  return '<figure class="'+layout+'"><button class="photo" data-id="'+i+'" data-key="'+key+'">'+picture(key,kind+' · '+s.title,layout)+'</button><figcaption class="number">'+kind+'</figcaption></figure>';
+ }
+ if(!s.ref)return frame(false);
+ return '<article class="plate"><div class="pair">'+frame(false)+frame(true)+'</div></article>';
+}
+function section(a){
+ const chapters=a.groups.map(([title,ids])=>{
+  const list=ids.filter(id=>id!==a.cover);
+  if(!list.length)return '';
+  return '<section class="chapter"><h3>'+esc(title)+'</h3>'+list.map(i=>plate(i)).join('')+'</section>';
+ }).join('');
+ return '<section class="area-section" tabindex="-1" id="'+a.slug+'" aria-labelledby="name-'+a.slug+'"><h2 class="book-title" id="name-'+a.slug+'">'+esc(a.name)+'</h2>'+plate(a.cover)+chapters+'</section>';
+}
+$('collection').innerHTML=areas.map(section).join('');
+$('collection').onclick=e=>{
+ const btn=e.target.closest('button[data-id]');
+ if(btn)enlarge(btn.dataset.id,btn.dataset.key);
+};
+const strip=$('strip');
+const navigation=[{slug:'all',name:'Video'},...areas];
+const links=navigation.map(({slug,name},index)=>{
+ const el=document.createElement('a');
+ el.href='#'+slug;
+ el.id='tab-'+slug;
+ el.className='area-tab';
+ el.innerHTML=(index?'':icon('grid'))+esc(name);
+ el.onkeydown=e=>{
+  const step={ArrowLeft:-1,ArrowRight:1}[e.key];
+  if(!step&&!['End','Home',' '].includes(e.key))return;
+  e.preventDefault();
+  const dest=links[step?wrap(index+step,links.length):e.key==='Home'?0:e.key==='End'?links.length-1:index];
+  dest.click();
+  dest.focus({preventScroll:true});
+ };
+ if(index)strip.append(el);else $('tabs').prepend(el);
+ return el;
+});
+function arrows(){
+ $('back').hidden=strip.scrollLeft<2;
+ $('forward').hidden=strip.scrollWidth-strip.clientWidth-strip.scrollLeft<=2;
+}
+let current=-1;
+function revealTab(){
+ if(current===0)strip.scrollLeft=0;
+ else if(current>0){
+  const box=strip.getBoundingClientRect(),cur=links[current].getBoundingClientRect();
+  if(cur.left<box.left+3||cur.right>box.right-3)
+   strip.scrollLeft+=cur.left-box.left-(box.width-cur.width)/2;
+ }
+ arrows();
+}
+strip.addEventListener('scroll',arrows,{passive:true});
+function shiftTabs(direction){
+ strip.scrollBy({left:direction*Math.max(150,strip.clientWidth*.74),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+}
+$('forward').onclick=()=>shiftTabs(1);
+$('back').onclick=()=>shiftTabs(-1);
+const blocks=navigation.map(a=>$(a.slug));
+function syncNavigation(){
+ let index=0;
+ const edge=$('rail').offsetHeight+Math.min(innerHeight*.22,180);
+ for(let i=1;i<blocks.length;i++){
+  if(blocks[i].getBoundingClientRect().top>edge)break;
+  index=i;
+ }
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)index=links.length-1;
+ if(current===index)return;
+ if(current>=0)links[current].removeAttribute('aria-current');
+ current=index;
+ links[current].setAttribute('aria-current','location');
+ revealTab();
+}
+let scheduled=false;
+window.addEventListener('scroll',()=>{
+ if(scheduled)return;
+ scheduled=true;
+ requestAnimationFrame(()=>{scheduled=false;syncNavigation()});
+},{passive:true});
+function legacyHash(){
+ const [slug,mode]=location.hash.slice(1).split('/');
+ if(mode&&navigation.some(a=>a.slug===slug))$(slug).scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',legacyHash);
+window.addEventListener('beforeprint',()=>document.querySelectorAll('#collection img[data-lazy]').forEach(loadImage));
+const detail=$('enlarge'),stage=$('stage'),detailImage=$('detailImage');
+let scale=1,x=0,y=0,drag=null;
+function enlarge(id,key=id){
+ const ref=String(key)!==String(id);
+ const name=(ref?'Reference':'Blender')+' · '+stills[id].title;
+ detailImage.src=imageURL(key);
+ detailImage.alt=name;
+ detail.setAttribute('aria-label',name);
+ $('save').hidden=ref;
+ $('save').href=detailImage.src;
+ $('save').download='Thorpe Park - '+stills[id].title+'.webp';
+ scale=1;x=y=0;drag=null;
+ detail.showModal();
+ adjust();
+}
+detailImage.onload=()=>{if(detail.open)adjust()};
+detail.onclose=()=>{detailImage.removeAttribute('src');stage.className=''};
+function adjust(){
+ const el=detailImage;
+ const ratio=el.naturalWidth?el.naturalWidth/el.naturalHeight:16/9;
+ const limitX=Math.max(0,(Math.min(el.clientWidth,el.clientHeight*ratio)*scale-el.clientWidth)/2);
+ const limitY=Math.max(0,(Math.min(el.clientHeight,el.clientWidth/ratio)*scale-el.clientHeight)/2);
+ x=Math.min(limitX,Math.max(-limitX,x));y=Math.min(limitY,Math.max(-limitY,y));
+ el.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';
+ stage.classList.toggle('zoomed',scale>1);
+ $('minus').disabled=scale<=1;
+ $('plus').disabled=scale>=8;
+ $('zoomValue').textContent=Math.round(scale*100)+'%';
+}
+function magnify(next,px,py){
+ const box=stage.getBoundingClientRect(),k=scale;
+ scale=Math.max(1,Math.min(8,next));
+ if(Math.abs(scale-1)<.02)scale=1;
+ const a=px===undefined?0:px-box.x-box.width/2,b=py===undefined?0:py-box.y-box.height/2;
+ x=a+(x-a)*scale/k;y=b+(y-b)*scale/k;
+ adjust();
+}
+$('plus').onclick=()=>magnify(scale*1.5);
+$('minus').onclick=()=>magnify(scale/1.5);
+$('zoomValue').onclick=()=>magnify(1);
+$('closeZoom').onclick=()=>detail.close();
+detail.onkeydown=e=>{
+ if(['+','=','-','0'].includes(e.key)&&!e.ctrlKey&&!e.metaKey){
+  e.preventDefault();
+  magnify(e.key==='0'?1:e.key==='-'?scale/1.5:scale*1.5);
+ }
+};
+stage.onwheel=e=>{
+ if(e.ctrlKey)return;
+ e.preventDefault();
+ magnify(scale*Math.exp(-e.deltaY*.002),e.clientX,e.clientY);
+};
+let moved=false;
+stage.onpointerdown=e=>{
+ moved=false;
+ if(scale<=1||!e.isPrimary)return;
+ drag={x,y,startX:e.clientX,startY:e.clientY};
+ stage.setPointerCapture(e.pointerId);
+ stage.classList.add('dragging');
+};
+stage.onpointermove=e=>{
+ if(!drag||!e.isPrimary)return;
+ const dx=e.clientX-drag.startX,dy=e.clientY-drag.startY;
+ if(Math.abs(dx)+Math.abs(dy)>6)moved=true;
+ x=drag.x+dx;y=drag.y+dy;adjust();
+};
+stage.onpointerup=stage.onpointercancel=()=>{drag=null;stage.classList.remove('dragging')};
+stage.onclick=e=>{
+ if(moved&&e.detail)return;
+ magnify(scale>1?1:3,e.detail?e.clientX:undefined,e.detail?e.clientY:undefined);
+};
+window.addEventListener('resize',()=>{syncNavigation();revealTab();if(detail.open)adjust()});
+
+// Resolve direct links before observing photos, including old per-area URLs.
+if(location.hash){
+ const slug=location.hash.slice(1).split('/')[0];
+ if(navigation.some(a=>a.slug===slug))$(slug).scrollIntoView({block:'start'});
+}
+syncNavigation();
+watch($('collection'),photos);
+</script>
+</body>
+</html>
