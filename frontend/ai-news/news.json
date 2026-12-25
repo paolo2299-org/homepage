@@ -1,5 +1,24 @@
 [
   {
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "date": "2026-12-23",
+    "tags": [
+      "Case Study"
+    ]
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "date": "2026-12-23",
+    "tags": [
+      "Agents",
+      "Opinion"
+    ]
+  },
+  {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "source": "OpenAI",
@@ -1032,73 +1051,6 @@
     "tags": [
       "Agents",
       "Developer Tools"
-    ]
-  },
-  {
-    "title": "Turn artifacts into Mac and Windows apps",
-    "url": "https://claude.com/resources/articles/install-as-app",
-    "source": "Claude",
-    "date": "2026-11-24",
-    "tags": [
-      "Product Launch"
-    ]
-  },
-  {
-    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-    "source": "Claude",
-    "date": "2026-11-24",
-    "tags": [
-      "Product Launch",
-      "Developer Tools"
-    ]
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "source": "OpenAI",
-    "date": "2026-11-24",
-    "tags": [
-      "Opinion"
-    ]
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "source": "OpenAI",
-    "date": "2026-11-24",
-    "tags": [
-      "Case Study"
-    ]
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI",
-    "date": "2026-11-24",
-    "tags": [
-      "Case Study",
-      "Enterprise"
-    ]
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "source": "OpenAI",
-    "date": "2026-11-24",
-    "tags": [
-      "Case Study",
-      "Agents"
-    ]
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI",
-    "date": "2026-11-24",
-    "tags": [
-      "Case Study",
-      "Enterprise"
     ]
   }
 ]
